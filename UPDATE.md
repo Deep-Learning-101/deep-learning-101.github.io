@@ -17,6 +17,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 ---
 
 - **[Olmicro (Ai2：五個全開放小模型、275M 至 2.7B，混合 Gated DeltaNet 架構、64K 上下文、1,707 個中間檢查點全公開)](https://huggingface.co/blog/allenai/olmicro)** `[2026-11-30]` `[開源權重]` `[小模型]` `[混合架構]` `[Gated DeltaNet]` `[64K 上下文]` `[研究用基礎模型]` `[Apache 2.0]`
+- **[Mistral Multimodal Embed (Clipstral：1.24B 多模態嵌入模型，圖像、影片、多語文字共用同一個 1,024 維向量空間，Apache 2.0 開源權重)](https://huggingface.co/mistralai/mistral-multimodal-embed-1B)** `[2026-11-30]` `[開源權重]` `[多模態嵌入]` `[圖像檢索]` `[影片檢索]` `[Apache 2.0]` `[1,024 維]`
 - **[DFly2 (騰訊混元：借目標模型稀疏 KV 快取的投機解碼草稿模型、0.85B、長上下文解碼最高 4.2 倍)](https://arxiv.org/abs/2611.34776)** `[2026-11-26]` `[開源權重]` `[投機解碼]` `[推論加速]` `[稀疏注意力]` `[Apache 2.0]` `[長上下文]`
 - **[Kandinsky ImageSR 2.0 (Kandinsky Lab：單一步驟 2 倍／4 倍超解析、同一組權重、MIT 開源、H100 上 1K 轉 4K 約 7.8 秒)](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)** `[2026-11-24]` `[開源權重]` `[超解析]` `[圖像增強]` `[一步擴散]` `[MIT]` `[最高8K]`
 - **[OCRia-nano-1 (LlamaIndex：8.1M 參數的 CPU 文件解析管線、4B 文件 VLM 蒸餾而來、ParseBench-2 59.2 勝過 Tesseract)](https://huggingface.co/llamaindex/OCRia-nano-1)** `[2026-11-23]` `[開源權重]` `[OCR]` `[文件解析]` `[CPU]` `[蒸餾]` `[ParseBench-2 59.2]`
