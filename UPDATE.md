@@ -16,6 +16,11 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Olmicro (Ai2：五個全開放小模型、275M 至 2.7B，混合 Gated DeltaNet 架構、64K 上下文、1,707 個中間檢查點全公開)](https://huggingface.co/blog/allenai/olmicro)** `[2026-11-30]` `[開源權重]` `[小模型]` `[混合架構]` `[Gated DeltaNet]` `[64K 上下文]` `[研究用基礎模型]` `[Apache 2.0]`
+- **[DFly2 (騰訊混元：借目標模型稀疏 KV 快取的投機解碼草稿模型、0.85B、長上下文解碼最高 4.2 倍)](https://arxiv.org/abs/2611.34776)** `[2026-11-26]` `[開源權重]` `[投機解碼]` `[推論加速]` `[稀疏注意力]` `[Apache 2.0]` `[長上下文]`
+- **[Kandinsky ImageSR 2.0 (Kandinsky Lab：單一步驟 2 倍／4 倍超解析、同一組權重、MIT 開源、H100 上 1K 轉 4K 約 7.8 秒)](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0)** `[2026-11-24]` `[開源權重]` `[超解析]` `[圖像增強]` `[一步擴散]` `[MIT]` `[最高8K]`
+- **[OCRia-nano-1 (LlamaIndex：8.1M 參數的 CPU 文件解析管線、4B 文件 VLM 蒸餾而來、ParseBench-2 59.2 勝過 Tesseract)](https://huggingface.co/llamaindex/OCRia-nano-1)** `[2026-11-23]` `[開源權重]` `[OCR]` `[文件解析]` `[CPU]` `[蒸餾]` `[ParseBench-2 59.2]`
+- **[Sage-Interaction (InternLM：9B 全雙工語音互動模型，邊聽邊說、任務委派給後台，FD-Bench v1.5 80.73 同組第一，Apache 2.0 開源權重)](https://huggingface.co/internlm/Sage-Interaction)** `[2026-11-23]` `[開源權重]` `[全雙工語音]` `[即時對話]` `[Apache 2.0]` `[MiniCPM-o 4.5]` `[任務委派]`
 - **[Ming-Image-0.2-Design (Ant Group inclusionAI：6B 設計專用文生圖、開源權重第一、複雜構圖與文字渲染、圖層拆到字元級)](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)** `[2026-11-26]` `[開源權重]` `[MIT]` `[文生圖]` `[設計]` `[6B]` `[AA-Image-T2I 1095]`
 - **[Sakana Namazu Small (Sakana AI：30B 推理模型、Nemotron 3 Nano 底座再訓練、25 項基準平均勝過 4 倍大的 Nemotron 3 Super、BrowseComp 73.5)](https://sakana.ai/namazu-small)** `[2026-11-25]` `[推理模型]` `[30B]` `[Nemotron 3 Nano]` `[長文理解]` `[BrowseComp 73.5]`
 - **[Inkling 2 Mini (Thinking Machines：循環 Transformer 首次做成開源權重模型、24 層中間 12 層每 token 跑 3 遍、26.4B／3.4B 激活、約 20GB 筆電可跑、Apache 2.0)](https://thinkingmachines.ai/news/inkling-2-mini/)** `[2026-11-21]` `[開源權重]` `[循環Transformer]` `[Agentic Coding]` `[本地部署]` `[Apache 2.0]`
