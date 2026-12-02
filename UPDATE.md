@@ -16,6 +16,11 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Amazon Ergo 1.0 (Amazon：1.1T MoE 開源權重旗艦、每 token 只激活 55B、百萬上下文、AA 智慧指數 38 為美國開源第一)](https://huggingface.co/Amazon-FMR/Ergo)** `[2026-12-01]` `[開源權重]` `[MoE]` `[1.1T]` `[編碼模型]` `[Agent 推理]` `[1M 上下文]` `[Amazon Ergo 授權]`
+- **[StepFun Step 5 (StepFun：600B／27B 旗艦正式版、AA 智慧指數 40、每任務成本降 36%，權重未出)](https://stepfun.com/step-5)** `[2026-12-01]` `[閉源API]` `[旗艦模型]` `[MoE]` `[600B]` `[Agent]` `[1M 上下文]`
+- **[Nokia × NVIDIA × T-Mobile AI-RAN (洛杉磯體育場實地試點：同一張商用 5G 網路同時跑通訊與 Physical AI，機器人回應快近一倍)](https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html)** `[2026-12-01]` `[企業落地]` `[AI-RAN]` `[Physical AI]` `[邊緣運算]` `[試點]` `[5G]`
+- **[Gemini 4 翻盤與 RSI 研發自動化 (Google DeepMind 掌門人 Kavukcuoglu：AI 競賽進入研發體系之戰)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)** `[2026-11]` 🔥 `[RSI 遞迴自我改進]` `[Gemini 4]` `[研發自動化]` `[Google DeepMind]`
+- **[Duplex-MPE：多人全雙工語音評測基準 (測的不是反應快，而是 AI 的社交分寸感)](https://arxiv.org/abs/2609.31948)** `[2026-09]` 🔥 `[全雙工評測]` `[多人對話]` `[選擇性回應]` `[開源基準]`
 - **[Olmicro (Ai2：五個全開放小模型、275M 至 2.7B，混合 Gated DeltaNet 架構、64K 上下文、1,707 個中間檢查點全公開)](https://huggingface.co/blog/allenai/olmicro)** `[2026-11-30]` `[開源權重]` `[小模型]` `[混合架構]` `[Gated DeltaNet]` `[64K 上下文]` `[研究用基礎模型]` `[Apache 2.0]`
 - **[Mistral Multimodal Embed (Clipstral：1.24B 多模態嵌入模型，圖像、影片、多語文字共用同一個 1,024 維向量空間，Apache 2.0 開源權重)](https://huggingface.co/mistralai/mistral-multimodal-embed-1B)** `[2026-11-30]` `[開源權重]` `[多模態嵌入]` `[圖像檢索]` `[影片檢索]` `[Apache 2.0]` `[1,024 維]`
 - **[DFly2 (騰訊混元：借目標模型稀疏 KV 快取的投機解碼草稿模型、0.85B、長上下文解碼最高 4.2 倍)](https://arxiv.org/abs/2611.34776)** `[2026-11-26]` `[開源權重]` `[投機解碼]` `[推論加速]` `[稀疏注意力]` `[Apache 2.0]` `[長上下文]`
