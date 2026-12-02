@@ -33,6 +33,29 @@ Deep Learning 101 不只是知識庫，也是一個持續交流的技術社群�
 - 線上交流會議：一對一或小範圍的技術主題討論。
 - 社群與內容合作：共同企劃、專題共創與活動合辦。
 
+## 📅 線上預約
+
+歡迎提交你想在 Deep Learning 101 社群交流分享的議題，或訂閱候選議題，排程確定後會自動收到通知。
+
+<iframe src="https://1999.twman.org/embed" width="100%" height="640" frameborder="0" style="border-radius:12px;border:1px solid #e5e7eb;"></iframe>
+
+[➕ 提交新議題](https://1999.twman.org/submit) &nbsp;&nbsp; [📋 查看完整平台](https://1999.twman.org)
+
+<script>
+// 接收 embed iframe 的互動事件，轉送到本頁 GA4
+window.addEventListener('message', function(e) {
+  if (e.origin !== 'https://1999.twman.org') return;
+  var d = e.data;
+  if (!d || d.type !== 'dl101_ga') return;
+  if (typeof gtag !== 'function') return;
+  gtag('event', d.event, {
+    event_category: 'embed_widget',
+    topic_title:    d.title  || undefined,
+    page_location:  window.location.pathname,
+  });
+});
+</script>
+
 ## 關於發起人
 
 TonTon Huang Ph.D.，Deep Learning 101 社群發起人。社群 2016 年成立，從台北 101 的實體聚會開始，現在以線上知識庫與社群持續運作，Facebook 社團約 1.7 萬名成員。曾任 HITCON 2015 Keynote 講者，長期研究 AI 與資訊安全，並經營本站的知識庫整理。個人完整經歷見 [個人網站](https://www.twman.org/)。
