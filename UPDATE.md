@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Plato's Key (史丹佛 Hazy Research：一個旋轉加一個縮放，讓不同 LLM 直接互借事實記憶)](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** `[2026-11]` 🔥 `[表徵對齊]` `[柏拉圖表徵假說]` `[跨模型知識遷移]` `[可解釋性]`
 - **[Amazon Ergo 1.0 (Amazon：1.1T MoE 開源權重旗艦、每 token 只激活 55B、百萬上下文、AA 智慧指數 38 為美國開源第一)](https://huggingface.co/Amazon-FMR/Ergo)** `[2026-12-01]` `[開源權重]` `[MoE]` `[1.1T]` `[編碼模型]` `[Agent 推理]` `[1M 上下文]` `[Amazon Ergo 授權]`
 - **[StepFun Step 5 (StepFun：600B／27B 旗艦正式版、AA 智慧指數 40、每任務成本降 36%，權重未出)](https://stepfun.com/step-5)** `[2026-12-01]` `[閉源API]` `[旗艦模型]` `[MoE]` `[600B]` `[Agent]` `[1M 上下文]`
 - **[Nokia × NVIDIA × T-Mobile AI-RAN (洛杉磯體育場實地試點：同一張商用 5G 網路同時跑通訊與 Physical AI，機器人回應快近一倍)](https://www.globenewswire.com/news-release/2026/12/01/3412670/0/en/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile.html)** `[2026-12-01]` `[企業落地]` `[AI-RAN]` `[Physical AI]` `[邊緣運算]` `[試點]` `[5G]`
