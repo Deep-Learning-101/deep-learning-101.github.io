@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Mistral", "Clipstral", "多模態嵌入", "向量檢索", "圖像檢索", "開源模型"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-02-mistral-clipstral.jpg
 ---
 
 {% include header.html %}

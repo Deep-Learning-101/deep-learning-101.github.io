@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Sage-Interaction", "InternLM", "全雙工語音", "MiniCPM-o", "語音 Agent"]
 tags: ["AI快訊", "語音"]
+image: /images/2026-12-02-sage-interaction.jpg
 ---
 
 {% include header.html %}

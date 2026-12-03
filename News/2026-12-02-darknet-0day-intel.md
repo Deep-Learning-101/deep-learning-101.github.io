@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["BI.ZONE", "暗網", "0Day", "威脅情報", "Remus Stealer"]
 tags: ["AI快訊", "資安"]
+image: /images/2026-12-02-darknet-0day-intel.jpg
 ---
 
 {% include header.html %}

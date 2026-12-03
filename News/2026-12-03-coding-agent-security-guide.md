@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["Claude Code", "編碼 Agent", "提示注入", "沙箱", "企業安全"]
 tags: ["AI快訊", "資安"]
+image: /images/2026-12-03-coding-agent-security-guide.jpg
 ---
 
 {% include header.html %}

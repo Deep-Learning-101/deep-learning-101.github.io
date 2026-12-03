@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Duplex-MPE", "全雙工語音", "語音評測", "MiniCPM-o", "多人對話"]
 tags: ["AI快訊", "語音"]
+image: /images/2026-12-02-duplex-mpe.jpg
 ---
 
 {% include header.html %}

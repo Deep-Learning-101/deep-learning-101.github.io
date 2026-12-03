@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["Serve Robotics", "Shared-Space Foundation Model", "外送機器人", "Physical AI", "端到端", "企業落地"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-03-serve-robotics-shared-space-foundation-model.jpg
 ---
 
 {% include header.html %}

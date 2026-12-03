@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["StepFun", "Step 5", "階躍星辰", "MoE", "AI Agent", "每任務成本"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-02-stepfun-step-5.jpg
 ---
 
 {% include header.html %}

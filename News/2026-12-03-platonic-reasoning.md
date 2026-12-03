@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["Platonic Reasoning", "Yann LeCun", "Balestriero", "JEPA", "多模態", "自監督學習"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-03-platonic-reasoning.jpg
 ---
 
 {% include header.html %}

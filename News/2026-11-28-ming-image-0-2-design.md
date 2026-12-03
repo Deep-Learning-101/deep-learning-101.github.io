@@ -7,6 +7,7 @@ date: 2026-11-28
 lang: zh-Hant
 keywords: ["Ming-Image", "InclusionAI", "螞蟻集團", "文生圖", "開源模型", "設計"]
 tags: ["AI快訊", "CV"]
+image: /images/2026-11-28-ming-image-0-2-design.jpg
 ---
 
 {% include header.html %}

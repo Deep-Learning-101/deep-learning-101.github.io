@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Dataflow Group", "Zero&One", "NTT DATA", "Bedrock AgentCore", "證照核驗", "AI Agent"]
 tags: ["AI快訊", "企業落地"]
+image: /images/2026-12-02-dataflow-zero-and-one.jpg
 ---
 
 {% include header.html %}

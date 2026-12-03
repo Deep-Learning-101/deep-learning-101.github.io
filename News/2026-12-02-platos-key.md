@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Plato's Key", "Hazy Research", "表徵對齊", "跨模型知識遷移", "柏拉圖表徵假說"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-02-platos-key.jpg
 ---
 
 {% include header.html %}

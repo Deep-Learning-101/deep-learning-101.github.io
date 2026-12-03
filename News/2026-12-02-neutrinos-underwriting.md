@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Neutrinos", "保險核保", "KYC", "文件自動化", "直通式處理"]
 tags: ["AI快訊", "企業落地"]
+image: /images/2026-12-02-neutrinos-underwriting.jpg
 ---
 
 {% include header.html %}

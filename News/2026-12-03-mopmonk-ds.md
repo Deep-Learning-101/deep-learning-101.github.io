@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["MopMonk", "ExploitGym", "漏洞利用", "DeepSeek", "AI 紅隊"]
 tags: ["AI快訊", "資安"]
+image: /images/2026-12-03-mopmonk-ds.jpg
 ---
 
 {% include header.html %}

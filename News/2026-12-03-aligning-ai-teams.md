@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["多 Agent", "AI Agent", "責任擴散", "Anthropic", "magelab"]
 tags: ["AI快訊", "AI Agent"]
+image: /images/2026-12-03-aligning-ai-teams.jpg
 ---
 
 {% include header.html %}

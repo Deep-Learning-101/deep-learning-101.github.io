@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["Kandinsky ImageSR 2.0", "Kandinsky Lab", "超解析", "圖像增強", "開源模型"]
 tags: ["AI快訊", "CV"]
+image: /images/2026-12-02-kandinsky-imagesr-2-0.jpg
 ---
 
 {% include header.html %}

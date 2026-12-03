@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["AI-RAN", "Nokia", "NVIDIA", "T-Mobile", "Physical AI", "邊緣運算", "5G"]
 tags: ["AI快訊", "企業落地"]
+image: /images/2026-12-02-nokia-nvidia-t-mobile-ai-ran.jpg
 ---
 
 {% include header.html %}

@@ -7,6 +7,7 @@ date: 2026-12-02
 lang: zh-Hant
 keywords: ["TrueLayer", "Papa Johns", "Pay by Bank", "AI Agent", "開放銀行", "VRP"]
 tags: ["AI快訊", "企業落地"]
+image: /images/2026-12-02-truelayer-papa-johns-lloyds.jpg
 ---
 
 {% include header.html %}

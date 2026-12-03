@@ -7,6 +7,7 @@ date: 2026-11-28
 lang: zh-Hant
 keywords: ["CHC Resources", "Rockwell", "模型預測控制", "MPC", "智慧製造", "節能"]
 tags: ["AI快訊", "企業落地"]
+image: /images/2026-11-28-rockwell-chc.jpg
 ---
 
 {% include header.html %}
