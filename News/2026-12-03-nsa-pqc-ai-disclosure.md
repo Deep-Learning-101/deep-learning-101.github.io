@@ -7,6 +7,7 @@ date: 2026-12-03
 lang: zh-Hant
 keywords: ["後量子密碼", "NSA", "PQC 遷移", "橢圓曲線", "密碼敏捷性", "Harvest Now Decrypt Later"]
 tags: ["AI快訊", "資安"]
+image: /images/2026-12-03-nsa-pqc-ai-disclosure.jpg
 ---
 
 {% include header.html %}
