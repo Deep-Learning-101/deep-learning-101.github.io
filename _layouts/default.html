@@ -210,6 +210,26 @@ audio {
 </script>
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v3d52b47920f24c319d37e2661827c42b1787588026925" integrity="sha512-d9sL6GJLXn6fInD1+TVXhTcQOsmxeHfmHAvwGDIxp5TO+uo1fiWW7mHomMj4MLRlCsJDTqXzWLHJFFlPCEIj/A==" data-cf-beacon='{"version":"2024.11.0","token":"fc0f4e2f76d3450bbcf5ca8c7c562e9b","r":1}' crossorigin="anonymous"></script>
+
+<script>
+// AI 快訊文章頁：記錄點進內文的站內連結（延伸閱讀導回深度頁），供 GA4 判讀導流效果
+document.addEventListener('click', function (e) {
+  if (!/^\/News\/.+/.test(window.location.pathname)) return;
+  var article = e.target.closest('article.markdown-body');
+  if (!article) return;
+  var a = e.target.closest('a');
+  if (!a || !article.contains(a)) return;
+  var url;
+  try { url = new URL(a.getAttribute('href'), window.location.origin); } catch (err) { return; }
+  if (url.origin !== window.location.origin) return;
+  if (url.pathname.indexOf('/News') === 0) return;
+  if (typeof gtag !== 'function') return;
+  gtag('event', 'click_news_deep', {
+    target_path: url.pathname,
+    page_location: window.location.pathname
+  });
+});
+</script>
 </body>
 </html>
   
