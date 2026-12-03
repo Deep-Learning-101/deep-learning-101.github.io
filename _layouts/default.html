@@ -130,6 +130,7 @@ audio {
         data-ad-client="ca-pub-4046615879480582">
 </amp-auto-ads>
   <article class="markdown-body">
+    {% if page.image and page.url contains '/News/20' %}<img src="{{ page.image }}" alt="{{ page.title }}" style="width:100%;height:auto;border-radius:12px;margin-bottom:20px;">{% endif %}
     {{ content }}
     {%- include related-posts.html -%}
   </article>
