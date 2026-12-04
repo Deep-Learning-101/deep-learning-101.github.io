@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[DL101 小助手實作案例（本站 132 篇文章做成 RAG 問答：2668 塊、雙路召回加本地 Rerank、附 MCP 端點）](https://deep-learning-101.github.io/RAG#rag-case)** `[2026-12-05]` `[RAG]` `[實作案例]` `[混合檢索]` `[Rerank]` `[MCP]`
 - **[Plato's Key (史丹佛 Hazy Research：一個旋轉加一個縮放，讓不同 LLM 直接互借事實記憶)](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** `[2026-11]` 🔥 `[表徵對齊]` `[柏拉圖表徵假說]` `[跨模型知識遷移]` `[可解釋性]`
 - **[Amazon Ergo 1.0 (Amazon：1.1T MoE 開源權重旗艦、每 token 只激活 55B、百萬上下文、AA 智慧指數 38 為美國開源第一)](https://huggingface.co/Amazon-FMR/Ergo)** `[2026-12-01]` `[開源權重]` `[MoE]` `[1.1T]` `[編碼模型]` `[Agent 推理]` `[1M 上下文]` `[Amazon Ergo 授權]`
 - **[StepFun Step 5 (StepFun：600B／27B 旗艦正式版、AA 智慧指數 40、每任務成本降 36%，權重未出)](https://stepfun.com/step-5)** `[2026-12-01]` `[閉源API]` `[旗艦模型]` `[MoE]` `[600B]` `[Agent]` `[1M 上下文]`
