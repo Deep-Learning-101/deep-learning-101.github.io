@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[AI Agent 開發完整指南上線 (原 LLM 頁的 AI Agent 與開發工具兩節獨立成頁；LLM 頁同步清理 2025 年前條目 87 則、推理模型節更新至 2026 年現況)](https://deep-learning-101.github.io/AI-Agent)** `[2026-12-06]` `[AI Agent]` `[MCP]` `[開發工具]` `[頁面重構]`
 - **[NVIDIA NIM 調校 (NVIDIA：不換模型只調執行期設定、開源模型每 GPU 吞吐最高約 2 倍、37 模型幾何平均 1.39 倍)](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)** `[2026-12-04]` `[推論加速]` `[NIM]` `[vLLM]` `[投機解碼]` `[KV 快取]`
 - **[Ash (Multiverse Computing：把開源 VLA π0.5 壓到約 1.5B、邊緣端可跑、模擬基準反勝原版)](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)** `[2026-12-04]` `[開源權重]` `[VLA]` `[機器人]` `[邊緣運算]` `[模型壓縮]`
 - **[Sico-GUI (Microsoft：四檔開源 Android 螢幕操作 Agent 模型、MIT 授權、9B 版 AndroidWorld 61.5%)](https://huggingface.co/microsoft/Sico-GUI-9B)** `[2026-12-04]` `[開源權重]` `[GUI Agent]` `[電腦操作]` `[Android]` `[MIT]`
