@@ -16,6 +16,14 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[NVIDIA NIM 調校 (NVIDIA：不換模型只調執行期設定、開源模型每 GPU 吞吐最高約 2 倍、37 模型幾何平均 1.39 倍)](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)** `[2026-12-04]` `[推論加速]` `[NIM]` `[vLLM]` `[投機解碼]` `[KV 快取]`
+- **[Ash (Multiverse Computing：把開源 VLA π0.5 壓到約 1.5B、邊緣端可跑、模擬基準反勝原版)](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)** `[2026-12-04]` `[開源權重]` `[VLA]` `[機器人]` `[邊緣運算]` `[模型壓縮]`
+- **[Sico-GUI (Microsoft：四檔開源 Android 螢幕操作 Agent 模型、MIT 授權、9B 版 AndroidWorld 61.5%)](https://huggingface.co/microsoft/Sico-GUI-9B)** `[2026-12-04]` `[開源權重]` `[GUI Agent]` `[電腦操作]` `[Android]` `[MIT]`
+- **[Qwen4-35B-A3B (阿里巴巴：Qwen4 世代首個開源權重模型、原生多模態 MoE、百萬上下文、Apache 2.0)](https://huggingface.co/Qwen/Qwen4-35B-A3B)** `[2026-12-04]` `[開源權重]` `[Apache 2.0]` `[多模態]` `[MoE]` `[1M 上下文]`
+- **[MedGemma 2 (Google：Gemma 4 底座的開放醫療模型、原生醫療工具呼叫、26B MoE 加 E4B 雙尺寸)](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)** `[2026-12-04]` `[開放模型]` `[醫療 AI]` `[工具呼叫]` `[Gemma 4]` `[MoE]`
+- **[FLUNG-8B (Black Forest Labs：FLUX 團隊首個語言模型、流程匹配寫文章、128 token 整塊並行精修)](https://huggingface.co/black-forest-labs/flung-8b)** `[2026-12-04]` `[開源權重]` `[流程匹配]` `[非自迴歸]` `[語言模型]` `[CC BY-NC]`
+- **[Molmo 3 (Ai2：開源 3D 視覺語言模型、4B／8B、Depth-Eval 83.0 勝 Gemini 4 Argon、指向加分割同一顆模型)](https://huggingface.co/blog/allenai/molmo3)** `[2026-12-03]` `[開源權重]` `[Apache 2.0]` `[3D 視覺]` `[VLM]` `[分割]` `[機器人]`
+- **[VisionPsy2 (Tether AI Research：850M／490M 端側視覺語言模型、26 項基準平均 69.30、Apache 2.0、手機 4 秒內回覆)](https://huggingface.co/blog/qvac/visionpsy2-blog)** `[2026-12-03]` `[開源權重]` `[Apache 2.0]` `[端側]` `[VLM]` `[手機]` `[輕量]`
 - **[DL101 小助手實作案例（本站 132 篇文章做成 RAG 問答：2668 塊、雙路召回加本地 Rerank、附 MCP 端點）](https://deep-learning-101.github.io/RAG#rag-case)** `[2026-12-05]` `[RAG]` `[實作案例]` `[混合檢索]` `[Rerank]` `[MCP]`
 - **[Plato's Key (史丹佛 Hazy Research：一個旋轉加一個縮放，讓不同 LLM 直接互借事實記憶)](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)** `[2026-11]` 🔥 `[表徵對齊]` `[柏拉圖表徵假說]` `[跨模型知識遷移]` `[可解釋性]`
 - **[Amazon Ergo 1.0 (Amazon：1.1T MoE 開源權重旗艦、每 token 只激活 55B、百萬上下文、AA 智慧指數 38 為美國開源第一)](https://huggingface.co/Amazon-FMR/Ergo)** `[2026-12-01]` `[開源權重]` `[MoE]` `[1.1T]` `[編碼模型]` `[Agent 推理]` `[1M 上下文]` `[Amazon Ergo 授權]`
