@@ -7,6 +7,7 @@ date: 2026-12-06
 lang: zh-Hant
 keywords: ["NVIDIA NIM", "推論加速", "vLLM", "投機解碼", "KV 快取", "吞吐"]
 tags: ["AI快訊", "LLM"]
+image: /images/2026-12-06-nvidia-nim-tuning.jpg
 ---
 
 {% include header.html %}
