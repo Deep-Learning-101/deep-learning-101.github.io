@@ -68,9 +68,10 @@ tags: ["RAG", "LLM", "Embedding", "實戰指南"]
       - [2.4.2 查詢優化（Query Optimization）：四種方法](#hybrid-search2)
   - [檢索後處理 (Post-Retrieval Processing)](#post-retrieval)
     - [2.5 Rerank：從「找得全」到「選得準」的關鍵一步](#rerank)
+    - [2.6 非中國供應鏈的 Embedding 與 Rerank 選型](#non-cn-rerank)
   - [前沿架構突破 (Advanced Paradigm)](#advanced-paradigm)
-    - [2.6 無向量 RAG：PageIndex 樹狀推理](#pageindex)
-    - [2.7 突破表格與排版限制：無向量視覺檢索 (Vectorless Visual RAG)](#visual-rag)
+    - [2.7 無向量 RAG：PageIndex 樹狀推理](#pageindex)
+    - [2.8 突破表格與排版限制：無向量視覺檢索 (Vectorless Visual RAG)](#visual-rag)
   - [LLM 生成優化 (LLM Generation)](#llm-gen)
   - [迭代優化與評估 (Iterative Optimization & Evaluation)](#evaluation)
     - [先評估檢索層：Hit@K 與 MRR](#evaluation)
@@ -282,7 +283,7 @@ CUDA_VISIBLE_DEVICES=1,2,3 xinference-local -H 0.0.0.0 -p 6006
 
 4.  **[Jina Embeddings V5 Omni（全模態向量化新星）](https://huggingface.co/jinaai/jina-embeddings-v5-omni-small)** `[2026-05]` 🔥
     * **核心優勢**：**打破模態孤島的全模態向量化霸主，真正實現圖、文、音、影「大一統」且完全相容舊有文字索引！** 創新採用凍結文字主幹、僅訓練 0.35% 輕量跨模態投影層的黑科技。它不僅單一模型就能原生支援四種模態的混合編碼（如：一句話+一張圖生成單一向量），更做到與前代 `v5-text` 逐位一致 (bit-identical)，讓老用戶升級時**完全免重建龐大的向量資料庫**。
-    * **解決痛點 / 推薦場景**：**完美解決傳統多模態 RAG 系統必須同時維護 CLIP (處理圖片) 與 Text Embedding 兩套獨立編碼器及向量空間的致命痛點，大幅降低硬體與維運成本。** 內建 4 種任務 LoRA 適配器（檢索、分類、聚類、匹配），並支援 MRL (Matryoshka) 動態降維技術，允許開發者實作「低維粗篩 → 高維精排」的極致省流管線。是打造**企業級全模態 RAG 知識庫**、**電商跨模態搜圖/搜片系統**，以及支援高併發 **vLLM 部署**的工業級大腦。
+    * **解決痛點 / 推薦場景**：**完美解決傳統多模態 RAG 系統必須同時維護 CLIP (處理圖片) 與 Text Embedding 兩套獨立編碼器及向量空間的致命痛點，大幅降低硬體與維運成本。** 內建 4 種任務 LoRA 適配器（檢索、分類、聚類、匹配），並支援 MRL (Matryoshka) 動態降維技術，允許開發者實作「低維粗篩 → 高維重排序」的極致省流管線。是打造**企業級全模態 RAG 知識庫**、**電商跨模態搜圖/搜片系統**，以及支援高併發 **vLLM 部署**的工業級大腦。
     * **資源**：[🐙 HuggingFace 模型權重](https://huggingface.co/jinaai/jina-embeddings-v5-omni-small)
     `[全模態向量化]` `[免重建索引]` `[Matryoshka降維]` `[vLLM原生支援]`
 
@@ -297,6 +298,7 @@ CUDA_VISIBLE_DEVICES=1,2,3 xinference-local -H 0.0.0.0 -p 6006
 | **voyage-ai/voyage-large-2-instruct** | 多語言 | 16384 | **66.08** | 68.32 | 閉源商用，檢索性能強勁。曾為 MTEB 榜首，現仍居頂級梯隊。 |
 | **BAAI/bge-m3** | 多語言 (100+) | 8192 | 64.63 | 68.31 | 多向量檢索，長文本處理，多功能。排名已下滑，但在特定功能上仍具優勢。 |
 | **intfloat/multilingual-e5-large-instruct** | 多語言 | 512 | 62.13 | 62.91 | 開源，指令微調先驅，穩定的基準模型。經典模型，已被新模型超越。 |
+| **nvidia/Nemotron-3.5-Embed-8B** | 多語言 (34) | 32768 | N/A（未公布） | N/A | 開源 (OpenMDW-1.1)，多模態 (文/圖)，非中國供應鏈首選。官方檢索數據：MMTEB (Retrieval) 75.45、ViDoRe V3 圖文 61.47、MIRACL-VISION 72.64 (皆 NDCG@10)；有 NIM 容器可地端部署。 |
 | **JinaAI/jina-embeddings-v2-base-en** | 英文為主 | 8192 | 61.15 | N/A | 曾是強力的開源選項。排名已下滑，被新模型大幅超越。 |
 | **jinaai/jina-embeddings-v5-omni-small** | 多模態 (圖/文/音/影) | 8192 | N/A | N/A | 全模態向量化，單模型支援四種模態混合編碼；與前代 v5-text bit-identical，免重建索引；內建 4 種 LoRA 任務適配器與 MRL 動態降維；vLLM 原生支援。**2026-05 最新發布，多模態 RAG 首選**。 |
 
@@ -402,7 +404,7 @@ Reranker 模型的核心是其 cross-encoder 架構。與 embedding 模型（bi-
 
 *   **重排序模型（精煉階段）**: 在初始檢索步驟之後，當召回的文件數量眾多、包含雜訊或與查詢意圖不夠一致時，重排序模型會介入。此階段扮演了至關重要的「精煉」（Precision）角色。它們使用更複雜的模型（例如交叉編碼器 Cross-Encoder，如 `BAAI/bge-reranker-v2-m3`）來重新排序或過濾這些文件，以提高其相關性。Cross-encoder 會將查詢與每一份候選文件成對地輸入模型，進行深度的互動式比對與注意力計算。這種方法的計算成本較高，但能極其精準地評估文件與查詢的真實關聯性。透過此步驟，系統能確保最終傳遞給 LLM 的上下文是關聯性最強、最精準的資訊，從而大幅提升生成回應的準確性與事實一致性。這對於處理時間敏感的即時資訊尤其重要。
 
-**Embedding 快篩 vs. Reranker 精排：**
+**Embedding 快篩 vs. Reranker 重排序：**
 嵌入模型適合快速從海量資料中找出「可能相關」的候選文件，但它無法完全抓住查詢和文件之間的細微差異。而 Rerank 模型則能更深入地分析每個候選文件的內容，進行更精確的相關性排序。兩者搭配，既保證了速度，也提高了最終結果的精確度。
 
 > **補充觀點：Rerank 的價值**
@@ -427,13 +429,30 @@ Reranker 模型的核心是其 cross-encoder 架構。與 embedding 模型（bi-
 
 *(註：排序結果基於Qwen3-Embedding-0.6B的top-100向量召回結果進行排序)*
 
+*(補充：NVIDIA Nemotron-3.5-Rerank-8B 未公布上表六項指標，其官方評測為視覺文件路線：以 Nemotron-3.5-Embed-1B 召回前 50 名重排序，ViDoRe V3 圖文 67.56、MIRACL-VISION 78.69 (NDCG@10)，與上表協議不同，不可直接相比；其供應鏈定位見 2.6 節。)*
+
 數據明確顯示了重排序模型在優化搜索結果方面的顯著性。幾乎所有嵌入模型都透過重排序獲得了改進。重排序模型，特別是 `CohereRerank` 和 `bge-reranker-large` (或其更新版本如 `BGE-reranker-v2-m3`)，展現了將任何嵌入模型轉化為具有競爭力的模型的能力。
 
 然而，引入重排序模型會增加延遲和系統複雜性。儘管開箱即用的重排序模型在某些推理任務上可能表現不佳，但透過微調可以實現最先進的性能。這也顯示了重排序模型在真實世界應用中，需要在模型大小、排名準確性以及延遲/吞吐量等系統要求之間取得平衡。
 
+<h4 id="non-cn-rerank">2.6 非中國供應鏈的 Embedding 與 Rerank 選型</h4>
+
+前面介紹的主流組合 (BGE、Qwen3) 有一個前提沒講：它們都來自中國廠商 (BGE 出自北京智源 BAAI、Qwen 出自阿里巴巴)。一般企業使用沒有問題，但政府標案、國防與關鍵基礎設施這類場景常有明文的供應鏈限制，中國來源的模型直接出局，選型邏輯要整個換掉：先過供應鏈審查，再比效能。
+
+2026 年底能成套採用的非中國組合，是 NVIDIA 的 Nemotron 3.5 系列：
+
+* **向量：Nemotron-3.5-Embed-8B**：原生 4096 維、支援動態降維 (128 至 4096)，上下文 32,768 tokens，文字檢索評測涵蓋 34 種語言 (含中文)，授權 OpenMDW-1.1。另有 1B 版 (2048 維) 供輕量場景。
+* **重排序：Nemotron-3.5-Rerank-8B**：多模態設計，問題用文字，候選文件可以是文字段落或整頁影像，對掃描文件特別有用；底座是 Mistral 的 Ministral-3-8B (Apache-2.0) 加 Pixtral 視覺編碼器，無中國模型血統，授權同為 OpenMDW-1.1。
+
+效能方面，它不只是「合規的替代品」。在視覺文件檢索這個主場，NVIDIA 公布的同協議對照 (NDCG@10) 中，Embed-8B 在 ViDoRe V3 圖文 (61.47 對 57.03) 與 MIRACL-VISION (72.64 對 68.33) 都贏過 Qwen3-VL-Embedding-8B，Rerank-8B 也在 ViDoRe V3 圖文 (67.56 對 66.03) 與 MIRACL-VISION (78.69 對 75.06) 贏過 Qwen3-VL-Reranker-8B (Qwen 數據為 NVIDIA 評測)。純文字檢索它公布的是 RTEB-16 78.46 與 MMTEB (Retrieval) 75.45，屬第一梯隊，但與 Qwen3 純文字版沒有同表對照。換句話說：文件型 RAG 它是 Qwen 的平替甚至小升級，純文字 RAG 它是同級候選，繁中場景仍建議自建題庫實測。
+
+兩支都有官方 NIM 容器可地端部署 (Embedding NIM 與 Reranking NIM)，並支援先在連網環境下載容器與模型快取、再搬入隔離網執行的 air-gap 模式；要注意 NIM 容器屬 NVIDIA AI Enterprise 授權，導入前先確認授權額度。同廠另有 llama-nemotron-embed-1b-v2 與 llama-nemotron-rerank-1b-v2 可作低延遲替代，跨廠備援可考慮 Microsoft 的 multilingual-e5-large-instruct (MIT)。
+
+最後一個實務提醒：判斷供應鏈不能只看品牌國籍，必須查底座模型。Jina embeddings v4、Surya OCR 2、Datalab Chandra 2、Mixedbread mxbai-rerank-v2 等西方產品，實際都衍生自 Qwen，在嚴格審查下同樣會被挑出來。反過來說，名字看起來洋派也不保證乾淨，逐支查 model card 的 base model 欄位才是正解。
+
 <h3 id="advanced-paradigm">前沿架構突破 (Advanced Paradigm)</h3>
 
-<h4 id="pageindex">2.6 無向量 RAG：PageIndex 樹狀推理</h4>
+<h4 id="pageindex">2.7 無向量 RAG：PageIndex 樹狀推理</h4>
 
 **📌 傳統向量 RAG 處理長文檔的三大缺陷：**
 
@@ -537,7 +556,7 @@ def generate_answer(query, context, client):
 
 <br>
 
-<h4 id="visual-rag">2.7 突破表格與排版限制：無向量視覺檢索 (Vectorless Visual RAG)</h4>
+<h4 id="visual-rag">2.8 突破表格與排版限制：無向量視覺檢索 (Vectorless Visual RAG)</h4>
 
 在企業級知識庫（如財務報表、資安法規、醫療 SOP）中，充滿了大量的**表格、流程圖與複雜排版**。傳統 RAG 系統在「文字提取」階段，往往會將 2D 的表格壓扁成 1D 的純文字，導致欄位錯位、語意斷裂，進而引發嚴重的 LLM 幻覺。
 
@@ -1206,7 +1225,7 @@ RAG 框架：LlamaIndex + identity context middleware
 
 <h2 id="rag-case">實作案例：把自己的知識庫做成 RAG 問答（DL101 小助手）</h2>
 
-理論講完，來看一個已經上線、任何人都能現場試的真實案例。[DL101 小助手](https://huggingface.co/spaces/DeepLearning101/DeepLearning101)就是用本站全部文章當知識庫的 RAG 系統：132 個檔案、切成 2668 塊、免費額度部署。它的檢索流程與本頁講的三招完全對應：混合檢索召回、Reranker 精排、生成時逐條附出處。以下是建置時的規格與五個實測取捨，數字皆為本站實測（2026 年 12 月）。
+理論講完，來看一個已經上線、任何人都能現場試的真實案例。[DL101 小助手](https://huggingface.co/spaces/DeepLearning101/DeepLearning101)就是用本站全部文章當知識庫的 RAG 系統：132 個檔案、切成 2668 塊、免費額度部署。它的檢索流程與本頁講的三招完全對應：混合檢索召回、Reranker 重排序、生成時逐條附出處。以下是建置時的規格與五個實測取捨，數字皆為本站實測（2026 年 12 月）。
 
 | 項目 | 規格 |
 | :--- | :--- |
@@ -1214,7 +1233,7 @@ RAG 框架：LlamaIndex + identity context middleware
 | 切塊 | 先照標題分節，每塊約 1200 字、上限 1800 字、重疊 120 字 |
 | Embedding | Nemotron 3.5 Embed 8B（4096 維），向量檔約 44MB |
 | 檢索 | 向量相似加 BM25 關鍵字雙路召回，RRF 融合取前 30 名 |
-| Rerank | bge-reranker-v2-m3 在伺服器本地精排，取前 6 至 8 塊生成 |
+| Rerank | bge-reranker-v2-m3 在伺服器本地重排序，取前 6 至 8 塊生成 |
 | 生成 | Nemotron 3.5 Super VL，只准用檢索段落回答，查無明說不猜 |
 
 ### 取捨一：2668 塊不用向量資料庫
@@ -1262,7 +1281,7 @@ RAG 框架：LlamaIndex + identity context middleware
 
 補充兩個常被問的：第一，chunk 不是越小越準，小塊的語意完整度差，向量反而容易抓錯鄰居；第二，與其糾結單一數字，不如先用評估集的檢索題跑兩三組參數對照，Hit@K 高的那組就是你的答案。
 
-### Rerank 參數：召回寧寬、精排寧準
+### Rerank 參數：召回寧寬、重排序寧準
 
 | 情境 | 第一階段召回 TopK | Rerank 後保留 TopN | 說明 |
 | :--- | :--- | :--- | :--- |
