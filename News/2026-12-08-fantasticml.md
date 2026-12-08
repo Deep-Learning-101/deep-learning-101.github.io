@@ -18,7 +18,8 @@ image: /images/2026-12-08-fantasticml.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-08 (台北時間)
 **事件時間**：2026-12-05 (台北時間)，BAIR 部落格發布 (論文 arXiv:2612.03329 於 12 月 2 日上傳)
 

@@ -18,7 +18,8 @@ image: /images/2026-12-06-nvidia-nim-tuning.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-06 (台北時間)
 **事件時間**：2026-12-05 01:49 (台北時間)，NVIDIA 技術部落格發布
 

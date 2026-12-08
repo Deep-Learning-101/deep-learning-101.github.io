@@ -18,7 +18,8 @@ image: /images/2026-12-07-spacex-gpu-lease.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-07 (台北時間)
 **事件時間**：2026-12-06 (台北時間)，8-K 文件曝光與馬斯克 X 貼文 (租約本身於 2026-12-01 簽署)
 

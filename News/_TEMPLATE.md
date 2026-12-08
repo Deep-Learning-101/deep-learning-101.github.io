@@ -31,7 +31,8 @@ tags: ["AI快訊"]
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：YYYY-MM-DD HH:MM (台北時間)
 
 # (事件標題)

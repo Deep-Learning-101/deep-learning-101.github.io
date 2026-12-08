@@ -18,7 +18,8 @@ image: /images/2026-12-08-cnx-dwight.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-08 (台北時間)
 **事件時間**：2026-12-07 (台北時間)，AWS 官方案例文章刊出 (Dwight 底座本身於 2026 年 8 月已上生產)
 

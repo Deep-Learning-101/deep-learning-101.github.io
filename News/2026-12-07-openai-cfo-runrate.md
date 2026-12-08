@@ -18,7 +18,8 @@ image: /images/2026-12-07-openai-cfo-runrate.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-07 (台北時間)
 **事件時間**：2026-12-03 (台北時間) Sarah Friar 於 Axios 峰會發言；影片 2026-12-04 傳開、2026-12-06 登上 Hacker News 熱議
 
