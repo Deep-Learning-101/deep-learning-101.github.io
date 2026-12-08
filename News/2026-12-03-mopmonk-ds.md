@@ -18,7 +18,8 @@ image: /images/2026-12-03-mopmonk-ds.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-03 (台北時間)
 **事件時間**：2026-11-27，掃地僧團隊公開 MopMonk-DS-1.0-Preview
 

@@ -18,7 +18,8 @@ image: /images/2026-12-02-nokia-nvidia-t-mobile-ai-ran.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-12-02 (台北時間)
 **事件時間**：2026-12-01，官方新聞稿公布實地試點成果
 

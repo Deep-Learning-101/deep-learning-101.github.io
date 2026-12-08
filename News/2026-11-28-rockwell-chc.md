@@ -18,7 +18,8 @@ image: /images/2026-11-28-rockwell-chc.jpg
 
 ---
 
-**作者**：[TonTon Huang Ph.D.](https://twman.org)
+**整理**：Deep Learning 101 (AI 協作整理)
+**編修**：[TonTon Huang Ph.D.](https://twman.org)
 **首次發布**：2026-11-28 (台北時間)
 **事件時間**：2026-11-26，Rockwell Automation 官方案例頁發布
 
