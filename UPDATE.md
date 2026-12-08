@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Ling 3.2 Flash (螞蟻集團 InclusionAI：560B 旗艦權重落地、每 token 只激活 25B、原生多模態、MIT 授權)](https://deep-learning-101.github.io/AI-Agent#upd-ling-3.2-flash)** `[2026-12-07]` `[開源權重]` `[MIT]` `[多模態]` `[MoE]` `[560B]` `[1M 上下文]`
 - **[Uno-Plus (MBZUAI IFM：K2-Horizon 專用投機解碼轉接器、整塊 token 一次起草、單流最高 2.4 倍、輸出與原模型完全一致)](https://deep-learning-101.github.io/AI-Agent#upd-uno-plus)** `[2026-12-06]` `[推論加速]` `[投機解碼]` `[K2-Horizon]` `[SGLang]` `[MIT]` `[無損加速]`
 - **[AI Agent 開發完整指南上線 (原 LLM 頁的 AI Agent 與開發工具兩節獨立成頁；LLM 頁同步清理 2025 年前條目 87 則、推理模型節更新至 2026 年現況)](https://deep-learning-101.github.io/AI-Agent)** `[2026-12-06]` `[AI Agent]` `[MCP]` `[開發工具]` `[頁面重構]`
 - **[NVIDIA NIM 調校 (NVIDIA：不換模型只調執行期設定、開源模型每 GPU 吞吐最高約 2 倍、37 模型幾何平均 1.39 倍)](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/)** `[2026-12-04]` `[推論加速]` `[NIM]` `[vLLM]` `[投機解碼]` `[KV 快取]`
