@@ -29,6 +29,25 @@ tags: ["AI Agent", "GitHub Codespaces", "Hermes", "實戰指南"]
 # 《在 CodeSpace 安裝 Hermes：瀏覽器裡裝好 AI Agent，再接上 LINE》
 _官方安裝腳本 + 設定精靈 + Cloudflare Tunnel 打通 LINE Webhook，模型走 NVIDIA NIM 的 Nemotron_
 
+**目錄**
+
+- [建立 Codespace](#建立-codespace)
+- [安裝 Hermes](#安裝-hermes)
+- [串接 LINE 官方帳號](#串接-line-官方帳號)
+- [用 Cloudflare Tunnel 打通 Webhook](#用-cloudflare-tunnel-打通-webhook)
+- [模型改走 NVIDIA NIM](#模型改走-nvidia-nim)
+- [延伸研究](#延伸研究)
+  - [先行研究：動手前先讀](#prior-research)
+    - [A 組先行研究](#prior-a)
+    - [B 組先行研究](#prior-b)
+    - [預印本 (arXiv)](#prior-arxiv)
+  - [A 組：呼叫工具前，先判斷這件工作該不該做](#group-a)
+  - [B 組：工具回傳內容檢查](#group-b)
+  - [怎樣判斷是真的有效 (兩組共用)](#effectiveness)
+- [2026-12-09 更新：Hermes 後來接上了土地公](#2026-12-09-更新hermes-後來接上了土地公)
+
+---
+
 ## 建立 Codespace
 
 打開官方 GitHub 專案：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
@@ -164,16 +183,6 @@ LINE_ALLOWED_USERS=你的LINE使用者ID (U 開頭，逗號分隔)
 ---
 
 ## 延伸研究
-
-本節目錄：
-
-- [先行研究：動手前先讀](#prior-research)
-  - [A 組先行研究](#prior-a)
-  - [B 組先行研究](#prior-b)
-  - [預印本 (arXiv)](#prior-arxiv)
-- [A 組：呼叫工具前，先判斷這件工作該不該做](#group-a)
-- [B 組：工具回傳內容檢查](#group-b)
-- [怎樣判斷是真的有效 (兩組共用)](#effectiveness)
 
 先講清楚 Hermes 內建已經有什麼，才知道要補的是哪一段。依官方安全文件，Hermes 出廠就帶著：危險指令執行前先過核准 (預設由一個輔助模型判斷風險，不確定的升級給人決定)，太離譜的指令 (例如 rm -rf /) 直接擋下，敏感路徑 (放金鑰的資料夾、.env) 禁止寫入，輸出裡的金鑰與 token 自動遮罩，全部操作留有完整紀錄，另外還可以把工具放進 Docker 沙盒裡跑。這些管的是同一件事：助手「要做的動作」危不危險。它不管的，剛好是兩組的題目：工具回傳給助手的內容乾不乾淨 (B 組)，以及這個動作到底在不在使用者交代的任務範圍內 (A 組)。
 
