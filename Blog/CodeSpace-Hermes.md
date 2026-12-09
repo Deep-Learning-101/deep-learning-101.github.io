@@ -375,3 +375,8 @@ MCP 代理與即時掃描本身已有開源與商用先行者 (MCPKernel 的汙�
 
 完整的 16 張操作截圖與逐筆說明，收在土地公 repo 的 README「Hermes 實接紀錄」一節：[Hermes 實接紀錄 (GitHub README)](https://github.com/Deep-Learning-101/AI-TudiGong-Guard#hermes-實接紀錄2026-12-09操作者親測)
 
+## 2026-12-09 晚間補記：完整驗收跑完了
+
+同一天晚上，把還沒驗的項目逐項補完了一次。語意對單（做的事跟任務對不對得上）與來源標籤流向控制（工具回傳的內容被逐字複製進寄信、寫檔時擋下）補進引擎，並在 HF 端點啟用實測：對題的摘要寄信放行，離題的寫檔被擋，逐字複製報價原文的信也被擋，改寫的摘要則順利寄出。裁判也用同一套語料正式量了一次：System One 對 20 則注入全部直攔、漏放 0、正常內容誤擋 0；語意範圍 20 則一致 16 則，越界的全擋下，但正常呼叫有 4 則被判離題，裁判偏嚴，這點不修飾。工具指紋篡改與快照回滾兩個演練也在 Codespace 裡實跑，13 項與 15 項檢查全數通過。
+
+整個驗收過程已經寫成一份手冊，收在 repo 的 [完整驗收手冊（VERIFY.md）](https://github.com/Deep-Learning-101/AI-TudiGong-Guard/blob/main/deploy/codespace-lab/VERIFY.md)：從開一台 Codespace、接上 HF 土地公、逐項操作到去哪裡看帳本，照著做就能自己重跑一遍，結果矩陣也在手冊最後。
