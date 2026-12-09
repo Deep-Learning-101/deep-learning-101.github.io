@@ -16,6 +16,8 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[NVIDIA NeurIPS 2026 開放模型統整：Nemotron-Cascade 奪最佳論文獎、14B 推理模型勝 671B 教師模型](https://deep-learning-101.github.io/AI-Agent#upd-nvidia-neurips2026-cascade)** `[2026-12-08]` `[開源權重]` `[NeurIPS 2026]` `[最佳論文]` `[推理模型]` `[14B]` `[NVIDIA Open Model License]`
+- **[Vidu S3 (生數科技：即時 1080p 影片模型家族、Avatar 口說互動角色加 Editing 即時影片編輯、權重已釋出)](https://deep-learning-101.github.io/Computer-Vision#upd-vidu-s3)** `[2026-12-07]` `[開源權重]` `[即時影片]` `[1080p]` `[Avatar]` `[影片編輯]` `[MoE]` `[自訂授權]`
 - **[Ling 3.2 Flash (螞蟻集團 InclusionAI：560B 旗艦權重落地、每 token 只激活 25B、原生多模態、MIT 授權)](https://deep-learning-101.github.io/AI-Agent#upd-ling-3.2-flash)** `[2026-12-07]` `[開源權重]` `[MIT]` `[多模態]` `[MoE]` `[560B]` `[1M 上下文]`
 - **[Uno-Plus (MBZUAI IFM：K2-Horizon 專用投機解碼轉接器、整塊 token 一次起草、單流最高 2.4 倍、輸出與原模型完全一致)](https://deep-learning-101.github.io/AI-Agent#upd-uno-plus)** `[2026-12-06]` `[推論加速]` `[投機解碼]` `[K2-Horizon]` `[SGLang]` `[MIT]` `[無損加速]`
 - **[AI Agent 開發完整指南上線 (原 LLM 頁的 AI Agent 與開發工具兩節獨立成頁；LLM 頁同步清理 2025 年前條目 87 則、推理模型節更新至 2026 年現況)](https://deep-learning-101.github.io/AI-Agent)** `[2026-12-06]` `[AI Agent]` `[MCP]` `[開發工具]` `[頁面重構]`
