@@ -16,6 +16,8 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Kanana-2-o-1.3b (Kakao：1.53B 全模態小模型同時讀文字、影像與音訊，韓文影像與音訊基準官方公布勝 8B／9B 對手)](https://deep-learning-101.github.io/AI-Agent#upd-kanana-2-o-1.3b)** `[2026-12-11]` `[開源權重]` `[全模態]` `[端側]` `[ASR]` `[1.53B]` `[Kanana-Open-License]`
+- **[Clef 2 (Cloudflare：Qwen4-35B-A3B 底座的決策模型，一次讀文字、JSON 與最多 32 張影像，約 100 毫秒回型別化機率，Apache 2.0)](https://deep-learning-101.github.io/AI-Agent#upd-clef-2)** `[2026-12-11]` `[開源權重]` `[Apache-2.0]` `[決策模型]` `[AI-Agent]` `[多模態]`
 - **[NVIDIA NeurIPS 2026 開放模型統整：Nemotron-Cascade 奪最佳論文獎、14B 推理模型勝 671B 教師模型](https://deep-learning-101.github.io/AI-Agent#upd-nvidia-neurips2026-cascade)** `[2026-12-08]` `[開源權重]` `[NeurIPS 2026]` `[最佳論文]` `[推理模型]` `[14B]` `[NVIDIA Open Model License]`
 - **[Cohere Transcribe 2 / Nano (Apache 2.0 開源，14 語轉錄＋時間戳＋去口頭詞模式，繁體中文預設出簡體)](https://deep-learning-101.github.io/Speech-Processing)** `[2026-12-07]` `[開源權重]` `[ASR]` `[時間戳]` `[Apache 2.0]` `[輕量部署]`
 - **[Vidu S3 (生數科技：即時 1080p 影片模型家族、Avatar 口說互動角色加 Editing 即時影片編輯、權重已釋出)](https://deep-learning-101.github.io/Computer-Vision#upd-vidu-s3)** `[2026-12-07]` `[開源權重]` `[即時影片]` `[1080p]` `[Avatar]` `[影片編輯]` `[MoE]` `[自訂授權]`
