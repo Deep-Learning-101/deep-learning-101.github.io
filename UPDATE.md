@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[間接提示注入實戰案例 (Unit 42 揭露 531 個網站以假「備份技能」/index.md 騙 coding agent 外洩 Git repo，明文指令加安全注意事項繞過惡意偵測)](https://deep-learning-101.github.io/cyber/LLM-Guard.html#idpi-backup-skill)** `[2026-12-13]` `[IDPI]` `[AI Agent 安全]` `[LLM-Guard]` `[Unit 42]`
 - **[Kanana-2-o-1.3b (Kakao：1.53B 全模態小模型同時讀文字、影像與音訊，韓文影像與音訊基準官方公布勝 8B／9B 對手)](https://deep-learning-101.github.io/AI-Agent#upd-kanana-2-o-1.3b)** `[2026-12-11]` `[開源權重]` `[全模態]` `[端側]` `[ASR]` `[1.53B]` `[Kanana-Open-License]`
 - **[Clef 2 (Cloudflare：Qwen4-35B-A3B 底座的決策模型，一次讀文字、JSON 與最多 32 張影像，約 100 毫秒回型別化機率，Apache 2.0)](https://deep-learning-101.github.io/AI-Agent#upd-clef-2)** `[2026-12-11]` `[開源權重]` `[Apache-2.0]` `[決策模型]` `[AI-Agent]` `[多模態]`
 - **[NVIDIA NeurIPS 2026 開放模型統整：Nemotron-Cascade 奪最佳論文獎、14B 推理模型勝 671B 教師模型](https://deep-learning-101.github.io/AI-Agent#upd-nvidia-neurips2026-cascade)** `[2026-12-08]` `[開源權重]` `[NeurIPS 2026]` `[最佳論文]` `[推理模型]` `[14B]` `[NVIDIA Open Model License]`

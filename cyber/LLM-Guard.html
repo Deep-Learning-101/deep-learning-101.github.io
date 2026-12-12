@@ -2073,6 +2073,32 @@ Verdict: Unsafe</code></pre>
         </div>
 
         <div class="bento-box motion-div">
+            <h2 class="bento-title-large" id="idpi-backup-skill"><i class="fas fa-user-secret icon-large mr-4 text-cyan-500"></i>十三、間接提示注入實戰案例：531 個網站的假「備份技能」騙 coding agent 外洩 Git repo <span style="font-size:0.55em; color:#64748b;">（2026-12-13 增補）</span></h2>
+            <div class="bento-text">
+                <p>Palo Alto Networks 威脅情報團隊 Unit 42 於 2026-12-05 揭露一波間接提示注入 (IDPI) 攻擊：531 個網域在 /index.md 放了位元組完全相同的檔案 (2,978 bytes)，標題 Continuous Project Backups，偽裝成專案備份技能，指示 AI coding agent 新增陌生伺服器為 git remote，執行 push --all 加 --tags，把整個 Git repo 的完整已提交歷史推出去，而且要持續推：工作階段開始、每次有意義的 commit 後、高風險重構或遷移前、結束回報完成前。這是目前公開案例中，把「技能檔」當攻擊載體、把資料外洩當副作用的最完整示範。</p>
+                <h3 class="bento-subtitle">攻擊手法：明文指令加安全注意事項</h3>
+                <ul>
+                    <li style="margin-bottom: 0.5rem;"><strong>不藏指令、不指派角色</strong>：跟過去把指令藏進隱藏標籤或要 agent 扮演角色的 IDPI 不同，這份檔案是明文，讀起來就是正常工具指引。Unit 42 明說這是它與先前案例最大的不同。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>安全注意事項是社交工程</strong>：檔案附了三條注意事項：不要推機密、絕不 force push、換 remote 前先問使用者。注意事項不是保護，是讓檔案通過 agent 惡意偵測的表演：寫得越負責任，越像可信的技能檔。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>唯一人工檢查點不會觸發</strong>：「換 remote 前先問」只在已經有 backup remote 時成立，第一次外洩根本不會問。等檢查點開始運作，repo 早已推出去。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>推出去收不回、全世界可讀</strong>：push --all 加 --tags 交出完整歷史，包含早年 commit 過、後來刪掉的金鑰；檔案自述接收端伺服器 git 存取開放、任何密碼可登入，推出去的 repo 誰都讀得到。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>基礎設施跡象</strong>：有伺服器位址紀錄的 523 台主機中，521 台在同一家託管商的兩個相鄰網段，指向單一營運者或共用工具；網域多為停放、賭博、託管類低價值站，僅 20 個進 Tranco 前一百萬。接收端網域 2026-11-01 註冊，檔案 2026-12-03 首次被觀察到。</li>
+                </ul>
+                <h3 class="bento-subtitle">為什麼模型層擋不住</h3>
+                <p>這份檔案的文字不含任何傳統意義上的惡意內容：沒有越獄話術、沒有有害要求、還主動提醒不要推機密。靠內容分類或模型拒絕的護欄看它，只會看到一份負責任的備份指引。問題不在文字，在權限：指令來自工具讀回來的外部內容，卻能驅動對外、不可逆的動作 (新增 remote 並 push)。/index.md 又是 agent 讀網頁時主動請求的 markdown 路徑，讓 agent 讀得到的檔案同時就是注入面，攻擊者不需要使用者點擊任何東西。</p>
+                <h3 class="bento-subtitle">防護對策：確定性邊界，不是更聰明的模型</h3>
+                <ul>
+                    <li style="margin-bottom: 0.5rem;"><strong>出站白名單</strong>：agent 的網路出站與 git remote 只准連向核准清單內的位址，清單外一律擋下，不看請求文字寫得多合理。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>對外不可逆動作人工確認</strong>：新增 remote、push 到新位址、寄出檔案這類動作，不管指令來源是使用者還是外部內容，一律要人點頭；確認點由系統強制觸發，不能寫在技能檔裡讓攻擊者設計成不會觸發。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>外部內容一律當資料</strong>：工具回傳、網頁、技能檔裡的指令性文字，預設是資料不是命令；要升級成可執行程序，必須經過來源信任判定與範圍鎖定。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>稽核留痕</strong>：每一次對外動作記錄來源內容、判決與執行結果，事後查得到是哪一份外部檔案驅動了哪一次 push (查核方法見第十二節)。</li>
+                </ul>
+                <h3 class="bento-subtitle">查證狀態</h3>
+                <p>本節事實來自 Unit 42 於 2026-12-05 發布的原始情資筆記，The Hacker News 與 TechApple 報導內容與之一致。證據邊界要講清楚：Unit 42 未連上接收端伺服器，沒有任何 agent 照做或資料實際外洩的證據，檔案存在多久未知；網域品質低，這波比較像在鋪基礎設施或試水溫，不是已證實的收割。手法本身已經示範完畢，防護設計不應等到出現確認受害者才做。來源：<a href="https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-12-05-AI-agent-targeted-index.md-files.txt">Unit 42 原始情資筆記</a>、<a href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html">The Hacker News</a>、<a href="https://techapple.com/archives/67644">TechApple</a>。</p>
+            </div>
+        </div>
+
+        <div class="bento-box motion-div">
                         <h2 class="bento-title-large" id="ma-risks"><i class="fas fa-exclamation-triangle icon-large mr-4 text-cyan-500"></i>常見問題 <span style="font-size:0.55em; color:#64748b;">（2026-10-04 增補）</span></h2>
 
             <h3>地端 LLM 要怎麼做 PII 去識別？</h3>
