@@ -1940,6 +1940,15 @@ Verdict: Unsafe</code></pre>
                         <tr><td><strong>DiffusionGemma＋OpenJev</strong></td><td>Google DeepMind＋社群</td><td>開源 Apache-2.0</td><td>✅</td><td>單次 diffusion pass</td><td>支援圖像輸入；diffusion 威脅模型特殊（context nesting 可繞過）</td></tr>
                     </tbody>
                 </table>
+                <h3 class="bento-subtitle">增補 (2026-12-16)：Nemotron 3.5 Decision，NVIDIA 首款開放權重決策模型</h3>
+                <p>NVIDIA 於 2026-12-15 美國時間發布首款決策模型 <strong>Nemotron 3.5 Decision</strong>：8.5B 稠密模型 (底座 Mistral Ministral 3、雙向注意力、128K 上下文)，給狀態、問題與有限選項，直接回每個選項的機率，不生成文字；快速模式狀態讀一次答全部問題，精準模式 (預設) 每題重讀狀態，單一請求最多 512 個問題。託管端點走 <code>/v1/systemone</code>，問題型別與 System One 的 noul 格式相同，已接那套介面的護欄換模型名即可評估。權重以 OpenMDW 1.1 開放，BF16 約 17GB 可地端執行，NVFP4 約 7.09GB 需 Blackwell FP4；官方公開 NeMo AutoModel 與 PyTorch 後訓練流程，企業可用自有標籤與門檻微調判斷層。</p>
+                <ul>
+                    <li style="margin-bottom: 0.5rem;"><strong>速度 (獨立榜單)</strong>：Decision Index 單張 RTX PRO 6000 中位延遲約 18 毫秒，5B 到 10B 級距最快；EXO Labs local.ai 在 DGX Spark 落在速度與準確度前緣。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>資安數字 (NVIDIA 公布的夥伴基準，各用各的資料集、不可交叉比)</strong>：Thoughtworks 銀行助理基準抓到 59/66 個隱藏提示注入、敏感資料 72/72，每則檢查 0.48 秒，對照推理模型 14.2 秒；CrowdStrike 微調後準確度相對提升 15%、運算約五分之一；Harvey 法律安全檢查誤報最少。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>保留事項</strong>：59/66 是約 89% 攔截率、不是全抓，漏檢部分仍需確定性邊界與人工確認補洞；夥伴數字尚未獨立複現，本站未實測；繁體中文表現尚無公開評測，台灣場景導入前須以自有題庫驗證；NVFP4 需 Blackwell GPU，一般顯卡用 BF16 版。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>護欄定位</strong>：與本節其他決策模型相同，是判斷層不是 PII 偵測器；價值在高頻有界判斷先過機率門檻、低信心升級大模型或真人，門檻與標籤定義由企業自己持有並可稽核。</li>
+                </ul>
+                <p style="font-size:0.85em; color:#64748b;">資源：<a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">NVIDIA 技術部落格 (2026-12-15)</a> ｜ <a href="https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b">build.nvidia.com 模型頁</a> ｜ <a href="https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/">TechOrange 報導 (2026-12-16)</a>。完整條目見 <a href="https://deep-learning-101.github.io/AI-Agent#upd-nemotron-3-5-decision">AI Agent 開發指南</a>。</p>
             </div>
         </div>
 
