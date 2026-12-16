@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 2026 LLM 完整指南：最新模型發布追蹤、排行榜與企業選型實測 (Qwen3、Llama、Gemini、Mistral)
-description: 即時追蹤 2026 年最新 LLM 發布動態與排行榜：Qwen3、Llama、Gemini、Mistral 等模型實測比較，附快速選型結論、RAG 與 AI Agent 選型建議、SLM 邊緣部署成本估算。給台灣開發者與企業的繁體中文選型指南。
+title: 大型語言模型（LLM）怎麼選？2026 選型結論：RAG、AI Agent、地端部署一次看懂
+description: 大型語言模型（LLM）怎麼選，先講結論：RAG 選 Qwen3、AI Agent 選 Gemini Flash、地端部署選 Llama 3.3。本頁持續追蹤 2026 年模型發布與排行榜，附推論框架比較、API 價格與邊緣部署成本，給台灣開發者與企業的繁體中文選型指南。
 permalink: /Large-Language-Model
 lang: zh-Hant
 schema_type: article

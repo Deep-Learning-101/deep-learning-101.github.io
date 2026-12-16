@@ -10,6 +10,7 @@
 三、date 欄位必填，結構化資料的 datePublished 靠它；內文更新不用改 date，寫進更新紀錄即可。
 四、標題要誠實，不下標過頭 (Discover 的基本要求)；內文標點全形，不用長破折號。
 五、文末延伸閱讀必填，連回對應的深度頁 (LLM、RAG、Speech、CV、Cyber 等)。
+六、image 欄位必填：主圖寬至少 1200px、16:9、內容相關的真實圖片（不要 logo 或純文字圖），這是 Google Discover 大圖預覽的前提；全站模板已設 max-image-preview:large。
 -->
 
 ---
@@ -21,6 +22,7 @@ date: YYYY-MM-DD
 lang: zh-Hant
 keywords: ["關鍵字一", "關鍵字二"]
 tags: ["AI快訊"]
+image: /images/YYYY-MM-DD-slug.jpg
 ---
 
 {% include header.html %}
