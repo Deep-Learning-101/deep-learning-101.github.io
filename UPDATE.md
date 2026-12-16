@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Gemini Decision 2 (Google 第二代決策模型：原生多模態直接回選項機率、AA 決策指數 79 並列榜首、API 累計逾 300 億次判斷，閉源 API)](https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2)** `[2026-12-16]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[多模態]` `[閉源 API]`
 - **[Nemotron 3.5 Decision (NVIDIA 首款決策模型：8.5B 開放權重、不生成文字直接回選項機率，Decision Index 中位延遲約 18 毫秒，OpenMDW 1.1)](https://deep-learning-101.github.io/AI-Agent#upd-nemotron-3-5-decision)** `[2026-12-16]` `[開放權重]` `[OpenMDW-1.1]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[8.5B]`
 - **[Fish Audio Realtime1-Mini (不經逐字稿聽原始音訊推理的開放權重全雙工語音核心，35B/A3B，社群授權)](https://deep-learning-101.github.io/Speech-Processing#upd-fish-realtime1-mini)** `[2026-12-15]` `[開放權重]` `[全雙工語音]` `[語音Agent]` `[輪替偵測]` `[社群授權]`
 - **[間接提示注入實戰案例 (Unit 42 揭露 531 個網站以假「備份技能」/index.md 騙 coding agent 外洩 Git repo，明文指令加安全注意事項繞過惡意偵測)](https://deep-learning-101.github.io/cyber/LLM-Guard.html#idpi-backup-skill)** `[2026-12-13]` `[IDPI]` `[AI Agent 安全]` `[LLM-Guard]` `[Unit 42]`

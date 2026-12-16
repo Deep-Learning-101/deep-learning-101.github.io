@@ -1949,6 +1949,14 @@ Verdict: Unsafe</code></pre>
                     <li style="margin-bottom: 0.5rem;"><strong>護欄定位</strong>：與本節其他決策模型相同，是判斷層不是 PII 偵測器；價值在高頻有界判斷先過機率門檻、低信心升級大模型或真人，門檻與標籤定義由企業自己持有並可稽核。</li>
                 </ul>
                 <p style="font-size:0.85em; color:#64748b;">資源：<a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">NVIDIA 技術部落格 (2026-12-15)</a> ｜ <a href="https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b">build.nvidia.com 模型頁</a> ｜ <a href="https://techorange.com/2026/12/16/nvidia-nemotron-decision-model-for-agents/">TechOrange 報導 (2026-12-16)</a>。完整條目見 <a href="https://deep-learning-101.github.io/AI-Agent#upd-nemotron-3-5-decision">AI Agent 開發指南</a>。</p>
+                <h3 class="bento-subtitle">增補 (2026-12-16)：Gemini Decision 2，Google 的託管 API 判斷層</h3>
+                <p>Google 於 2026-12-15 發布第二代決策模型 <strong>Gemini Decision 2</strong>，與上則 NVIDIA Nemotron 3.5 Decision 同日登場，定位正好互補：NVIDIA 賣開放權重與地端，Google 賣規模與多模態、閉源 API。給輸入與固定問題直接回每個選項的機率，不逐字生成，題型 noul (是非)、choice (選擇)、score (評分準則)，與 System One 及 NVIDIA 決策模型同構，已接那套介面的護欄幾乎不用改問題格式。原生多模態是護欄場景的差異點：文字、圖片、音訊、影片、PDF 直接判，客服錄音免先轉文字就能查合規與敏感內容，Agent 點擊前可先驗證畫面狀態。單次請求最多 1,000 道題、輸入加問題合計上限 256K token、共用輸入只計費一次，價格每百萬輸入 token 0.1 美元、輸出免費。</p>
+                <ul>
+                    <li style="margin-bottom: 0.5rem;"><strong>效能與量級 (Google 公布，榜單為 Artificial Analysis)</strong>：決策指數 79 分與 Fastino GLiDE v1.3 並列榜首，較第一代高 13 分，API 端到端延遲 120 到 170 毫秒。Decisions API 2026 年 11 月上線以來累計逾 300 億次判斷，YouTube 內容品質評估、Google Shopping 報價篩選已在正式環境使用，是目前託管決策模型最強的採用證據。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>護欄適配</strong>：合規檢查、敏感內容判讀、工具呼叫前的安全確認、案件分流這類高頻有界判斷，可先過機率門檻、低信心升級大模型或真人；多模態輸入讓錄音與畫面不必先轉文字，少一層轉換就少一層資訊流失與注入面。</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>保留事項</strong>：閉源 API，資料須送 Google 雲端，地端與資料不出境場景不適用，該場景應評估上則的開放權重模型；79 分、延遲與 300 億次皆為 Google 公布口徑，尚未獨立複現，本站未實測；繁體中文表現尚無公開評測，台灣場景導入前須以自有題庫驗證，門檻與標籤定義仍應由企業自己持有並可稽核。</li>
+                </ul>
+                <p style="font-size:0.85em; color:#64748b;">資源：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Google 官方部落格 (2026-12-15)</a> ｜ <a href="https://www.ithome.com.tw/news/181393">iThome 報導 (2026-12-16)</a>。完整條目見 <a href="https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2">AI Agent 開發指南</a>。</p>
             </div>
         </div>
 
