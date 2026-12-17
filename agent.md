@@ -55,8 +55,8 @@ _那些AI 代理 (AI Agents) 與 代理式人工智慧 (Agentic AI) 實戰踩過
   - [Andrew Ng: State of AI Agents, LangChain Interrupt](https://www.youtube.com/watch?v=4pYzYmSdSH4)：一場 LangChain CEO Harrison Chase與Andrew Ng的爐邊對話
   - **2025-06-05**：[Get started with building Fullstack Agents using Gemini 2.5 and LangGraph](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart)
 - DEMO  
-  - **[台灣金融業在GenAI的現況和未來可能發展](https://deep-learning-101.github.io/gemini-fullstack-langgraph/FinGenAI)**
-  - [FinRobot](https://www.alphaxiv.org/zh/overview/2405.14767)；[DeepWiki](https://deepwiki.com/AI4Finance-Foundation/FinRobot)；可支援 Gemini-2.5-Pro-preview-05-06，**[基於 AutoGen](https://deep-learning-101.github.io/FinRobot/FinRobot-GOOGL)**
+  - **[台灣金融業在GenAI的現況和未來可能發展](https://deep-learning-101.github.io/Blog/FinGenAI)**
+  - [FinRobot](https://www.alphaxiv.org/zh/overview/2405.14767)；[DeepWiki](https://deepwiki.com/AI4Finance-Foundation/FinRobot)；可支援 Gemini-2.5-Pro-preview-05-06，**[基於 AutoGen](https://deep-learning-101.github.io/Blog/FinRobot-GOOGL)**
 
 ---
 
@@ -279,7 +279,7 @@ AI Agents 與 Agentic AI 的開發與部署仍處於快速演進期。許多開�
     *   **Open Deep Search (ODS) by Sentient Foundation:** 作為 Perplexity 和 ChatGPT Search 的替代方案，使 LLM 能夠使用推理代理和網路搜尋。
     *   **Hugging Face's Open DeepResearch:** 在24小時內複製了 OpenAI Deep Research 的成果。
     *   **Open Deep Research by Firecrawl:** 利用 Firecrawl 的搜尋和提取功能。
-    *   **Gemini-Fullstack-Langgraph:** [開源版 Perplexity](https://deep-learning-101.github.io/gemini-fullstack-langgraph/FinGenAI)
+    *   **Gemini-Fullstack-Langgraph:** [開源版 Perplexity](https://deep-learning-101.github.io/Blog/FinGenAI)
 
 #### 比較維度
 
