@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Nokia、NVIDIA 與 T-Mobile 在體育場跑通 AI-RAN：機器人感知 276 毫秒，快雲端近一倍"
-description: "Nokia、NVIDIA 與 T-Mobile 在 12 月 1 日公布 AI-RAN 實地試點：洛杉磯 Dignity Health 體育場的同一張商用 5G 網路同時跑通訊與 Physical AI 應用。Serve Robotics 實測邊緣感知延遲 276 毫秒，對雲端 502 毫秒。本篇整理試點內容與查證口徑。"
+description: "Nokia、NVIDIA 與 T-Mobile 在體育場跑通 AI-RAN：同一張商用 5G 網路同時跑通訊與 Physical AI，機器人邊緣感知延遲 276 毫秒、快雲端近一倍。附試點內容與查證口徑。"
 permalink: /News/2026-12-02-nokia-nvidia-t-mobile-ai-ran
 date: 2026-12-02
 lang: zh-Hant

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Claude Code 完全指南 2026：安裝、CLAUDE.md、Skills、MCP 整合一次學會 (附實戰避坑清單)"
+title: "Claude Code 完全指南 2026：安裝、Skills、MCP 一次學會"
 description: "繁體中文最完整的 Claude Code 實戰教學：安裝設定、CLAUDE.md 寫法、Skills 安裝管理、上下文管理技巧、free-claude-code 本地閘道，到企業大型 Repo 部署策略與常見踩坑解法，新手入門到團隊導入都適用。"
 permalink: /Blog/ClaudeCode
 lang: zh-Hant

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "在 GitHub Codespace 安裝 Hermes Agent 完整教學：瀏覽器裝好、接上 LINE、模型走 NVIDIA NIM Nemotron"
-description: "完整記錄在 GitHub Codespace 用官方安裝腳本安裝 Nous Research 的 Hermes Agent (v0.22.5)：跑設定精靈、串接 LINE 官方帳號、用 Cloudflare Tunnel 打通 Webhook、模型改走 NVIDIA NIM 的 Nemotron，全程在瀏覽器完成。文末附延伸研究：MCP 工具輸出完整性與間接提示詞防禦架構草案。"
+title: "GitHub Codespace 安裝 Hermes Agent 教學：接 LINE 走 NVIDIA NIM"
+description: "在 GitHub Codespace 用官方腳本安裝 Hermes Agent（v0.22.5）：串接 LINE 官方帳號、Cloudflare Tunnel 打通 Webhook、模型走 NVIDIA NIM Nemotron，全程瀏覽器完成。文末附 MCP 工具輸出完整性研究草案。"
 permalink: /Blog/CodeSpace-Hermes
 lang: zh-Hant
 keywords: ["GitHub Codespaces", "Hermes Agent", "Nous Research", "AI Agent", "NVIDIA NIM", "Nemotron", "LINE", "Cloudflare Tunnel", "MCP"]

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Mistral 開源 Clipstral：1.24B 多模態嵌入模型，圖像、影片、文字共用一個向量空間"
-description: "Mistral 於 2026 年 11 月 30 日推出 Mistral Multimodal Embed (代號 Clipstral)，1.24B 參數、Apache 2.0 開源權重，圖像、影片與多語文字落在同一個 1,024 維向量空間，官方基準圖像檢索 80.2、影片檢索 64.0 同級第一。本篇整理規格、基準與限制。"
+description: "Mistral 開源 Clipstral 多模態嵌入模型：1.24B 參數、Apache 2.0，圖像、影片與多語文字共用 1,024 維向量空間，官方基準圖像檢索 80.2、影片 64.0。附規格與限制整理。"
 permalink: /News/2026-12-02-mistral-clipstral
 date: 2026-12-02
 lang: zh-Hant

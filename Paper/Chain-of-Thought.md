@@ -1,7 +1,9 @@
-
 ---
 layout: default
-title: Deep Learning 101, Taiwan’s pioneering and highest deep learning meetup, launched on 2016/11/11 @ 83F, Taipei 101
+title: "思維鏈（CoT）能解釋模型推理嗎？可解釋性論文解析"
+description: "思維鏈（Chain-of-Thought）寫出的推理過程，未必是模型真正的決策原因。本頁彙整 CoT 可解釋性研究重點：忠實解釋的定義、思維鏈的假象，以及企業導入時該如何看待模型自述理由。"
+permalink: /Paper/Chain-of-Thought
+lang: zh-Hant
 tags: ["LLM", "論文解析", "Chain-of-Thought"]
 ---
 

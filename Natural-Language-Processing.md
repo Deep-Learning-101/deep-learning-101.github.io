@@ -1,6 +1,6 @@
 ---
 layout: default
-title: NLP 自然語言處理資源懶人包 | Transformers, BERT & RAG | Deep Learning 101
+title: "NLP 自然語言處理懶人包：Transformers、BERT 與 RAG"
 description: 2026 NLP 技術與論文資源彙整。從基礎的 Transformers、BERT 到最新的 RAG (檢索增強生成) 技術架構解析，提供研究人員與開發者最紮實的自然語言處理指南。
 permalink: /Natural-Language-Processing
 lang: zh-Hant

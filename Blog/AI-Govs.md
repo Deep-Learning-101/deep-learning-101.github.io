@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 企業 AI 治理框架 2026：AI Gateway 架構、政策執行控制與 ISO 42001 實踐指南
-description: "企業如何在不洩漏機密的前提下進行 AI 標竿分析？本指南解析差分隱私、零信任 AI Gateway 架構（含 Agent Identity、Agent Registry、Agent Observability）在 HR 高風險 AI 應用的落地做法，含 ISO/IEC 42001 稽核準備要點與 Spanner 資料層治理實踐。"
+description: "企業 AI 治理怎麼做？解析差分隱私與零信任 AI Gateway 架構（Agent Identity、Registry、Observability），含 ISO/IEC 42001 稽核準備與 HR 高風險 AI 應用落地做法。"
 permalink: /Blog/AI-Govs
 lang: zh-Hant
 keywords: ["AI治理", "差分隱私", "零信任架構", "HR AI", "AI標竿分析", "ISO 42001", "EU AI Act", "主權AI", "企業風險管理", "OWASP Agentic AI", "資料護欄", "人工智慧基本法"]

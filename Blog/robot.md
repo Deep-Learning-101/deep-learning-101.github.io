@@ -1,6 +1,9 @@
 ---
 layout: default
-title: Deep Learning 101, Taiwan’s pioneering and highest deep learning meetup, launched on 2016/11/11 @ 83F, Taipei 101
+title: "AI 陪伴機器人：2025 趨勢、技術突破與市場展望"
+description: "AI 陪伴機器人為什麼在 2025 年升溫？本頁整理服務型與陪伴型機器人的技術突破、市場潛力與產業趨勢，含 GenAI 導入後的人機互動變化與未來展望。"
+permalink: /Blog/robot
+lang: zh-Hant
 tags: ["AI Robot", "GenAI", "產業趨勢"]
 ---
 

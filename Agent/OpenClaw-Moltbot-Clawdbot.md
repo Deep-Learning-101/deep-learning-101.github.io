@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "2026 本地端 AI Agent 實戰教學：OpenClaw (Clawdbot) 零成本自動化部署及衍生專案比較"
-description: "想要專屬的開源 AI Agents？完整教學帶你在本地端零成本部署 OpenClaw (Moltbot/Clawdbot)，直接串接 Line、Discord、Slack 等通訊軟體，打造高隱私的個人自動化助理！ironclaw、nemoclaw、trustclaw、nanoclaw、picoclaw、nullclaw 等衍生專案比較表也在文末提供。2026年10月更新：nanoMuse、OpenMuse 等新一代個人 Agent 對照。"
+description: "本地端零成本部署 OpenClaw（Moltbot/Clawdbot）完整教學：串接 LINE、Discord、Slack 打造高隱私個人 AI 助理，文末附 ironclaw、nanoclaw 等衍生專案比較與 2026 年 10 月更新對照。"
 permalink: /Agent/OpenClaw-Moltbot-Clawdbot
 lang: zh-Hant
 keywords: ["OpenClaw", "MoltBot", "Clawdbot", "AI Agent", "本地部署", "AI 助手", "自動化", "OpenClaw衍生專案比較", "nanoMuse", "OpenMuse"]

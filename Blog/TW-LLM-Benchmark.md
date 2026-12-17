@@ -1,6 +1,6 @@
 ---
 layout: default
-title: 台灣 LLM 實測對決：Llama-3-Taiwan vs TAIDE vs Qwen3，繁體中文誰最強？（TMLU 完整數據）
+title: "台灣 LLM 實測：Llama-3-Taiwan、TAIDE、Qwen3 繁中誰最強？"
 description: 台灣做的 LLM 到底行不行？用 TMLU、TMMLU+、TW Legal Eval 實測 Llama-3-Taiwan、TAIDE、Breeze2 與 Qwen3 的繁體中文表現，附 Embedding 選型建議與開發者選型結論。
 permalink: /Blog/TW-LLM-Benchmark
 lang: zh-Hant

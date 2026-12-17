@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "MCP 與 AI Agent 完整指南 2026：LangGraph、AutoGen 框架比較與 Agentic AI 實戰陷阱"
-description: "台灣最完整的 AI Agent 實戰解析。深度比較 MCP、LangGraph、AutoGen 架構差異，揭露 5 大企業導入陷阱，解析從 Demo 到生產的五大深淵（治理、運行時、安全、可觀測性、資料），附 Agent Harness、Model Armor、Agent Substrate 實戰指南與 OWASP ASI 安全防禦。"
+title: "AI Agent 完整指南 2026：MCP、LangGraph、AutoGen 比較"
+description: "AI Agent 怎麼落地？比較 MCP、LangGraph、AutoGen 架構差異，揭露 5 大企業導入陷阱與從 Demo 到生產的五大深淵，附 Agent Harness、Model Armor 與 OWASP ASI 安全防禦實戰。"
 permalink: /agent
 lang: zh-Hant
 keywords: ["AI Agent", "Agentic AI", "代理式人工智慧", "AutoGen", "MCP", "LangGraph", "AI資安"]
