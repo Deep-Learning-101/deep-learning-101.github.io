@@ -55,6 +55,16 @@ image: /images/YYYY-MM-DD-slug.jpg
 
 ## 延伸閱讀
 
+(必填：依主題連回對應的長期深度頁，讓短稿流量導向常青內容。對照表：
+LLM 模型發布或排行榜 → /Large-Language-Model；
+推論框架或部署 → /Blog/vLLM-Ollama-SGLang-LLaMAcpp，硬體與 VRAM → /Blog/LLM-VRAM-Hardware-Guide；
+RAG 或 Embedding → /RAG；
+語音 ASR／TTS → /Speech-Processing；
+AI Agent 或 MCP → /agent；
+電腦視覺 → /Computer-Vision；
+資安護欄 → /cyber/LLM-Guard。
+至少連一篇，錨文字寫深度頁標題或主題，不要寫「點此」。短稿裡有長期價值的數字（基準、價格、授權），回補對應深度頁並在其更新快訊留連結回本篇。)
+
 - [(深度頁標題)](https://deep-learning-101.github.io/(深度頁路徑))
 
 ## 更新紀錄

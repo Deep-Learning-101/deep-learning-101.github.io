@@ -263,7 +263,7 @@ AI Agent 的強大不在於單打獨鬥，而在於流程設計。以下精選�
   * **特色**：你電腦上的全天候數位管家。可直接串接 Line、Telegram、WhatsApp 等通訊軟體，接收指令並**實際操作你的電腦**（如整理信箱、操作網頁）。
   * **必讀資源**：
     * [官方簡體中文文件](https://docs.openclaw.ai/zh-CN)
-    * [深度技術與資安風險分析](https://deep-learning-101.github.io/LLM/OpenClaw-Moltbot-Clawdbot)
+    * [深度技術與資安風險分析](https://deep-learning-101.github.io/Agent/OpenClaw-Moltbot-Clawdbot)
     * [白話文分析 ](https://blog.twman.org/2026/02/OpenClaw.html)
     * [ZeroClaw (低功耗部署版)](https://github.com/zeroclaw-labs/zeroclaw)
     * [DeepWiki](https://deepwiki.com/openclaw/openclaw)

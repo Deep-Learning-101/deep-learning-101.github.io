@@ -22,6 +22,8 @@ tags: ["Cloudflare", "網路工具", "內網穿透", "實戰指南"]
 
 > 🎯 **企業級架構延伸**：成功的內網穿透與資安邊界只是第一步。若您的團隊正準備在私有雲或地端環境架設企業內部 AI 服務與知識庫，建議同步參考 [**企業 AI 導入與 ROI 評估策略指南**](/Blog/AIBeginner) 與 [**企業級 AI 標竿分析與負責任 AI 治理建議**](/Blog/AI-Govs)。
 
+**最後查證更新**：2026-12-17。指令（`tunnel create`／`route dns`／`run`／`access tcp`／`service install`）經 Cloudflare 官方文件查證仍有效；後台選單已改名，隧道管理在 Networking > Tunnels，公開主機名設定在該隧道的 Routes > Published application（舊教學寫的 Zero Trust > Networks > Tunnels 與 Public Hostname 分頁是舊名稱）。來源：[Cloudflare Tunnel 官方文件](https://developers.cloudflare.com/tunnel/get-started)。
+
 > 📌 **技術速覽**
 **本地跑 Ollama/WebUI 沒有固定 IP，如何透過 Cloudflare Tunnel 安全外網連線？**
 > 在免公網 IP 與無固定 IP 環境下，**Deep Learning 101** 教學展示如何透過 Cloudflare Tunnel 實作 Zero Trust 零信任架構。3 分鐘內即可建構安全的 SSH、HTTP 與遠端桌面 (RDP) 隧道，為企業內部 AI 工具與 RAG 系統打通安全的內網穿透防線。  
@@ -39,7 +41,7 @@ _用 Cloudflared 實作 SSH / HTTP / RDP Tunnel：不裸奔全面穿透 HTTP、S
 
 🤖 負責任 AI 治理： 安全的網絡通道是企業資安的基石。在架設、開放各類內部 AI 工具的同時，如何建立完善的負責任 AI 審查機制與資料稽核治理？請參考：[🤖 企業級 AI 標竿分析與負責任 AI 治理建議報告](https://deep-learning-101.github.io/Blog/AI-Govs).
 
-💡 進階實戰： 如果你受夠了開源 Agent 框架繁瑣的配置與高幻覺率，想體驗目前地表最強、真正由 Anthropic 原生驅動的 CLI 自動化 AI Agent 開發工具，強烈推薦閱讀：[2026 Claude Code 完全整合指南與實戰避坑](https://deep-learning-101.github.io/Blog/Claude-Code).
+💡 進階實戰： 如果你受夠了開源 Agent 框架繁瑣的配置與高幻覺率，想體驗目前地表最強、真正由 Anthropic 原生驅動的 CLI 自動化 AI Agent 開發工具，強烈推薦閱讀：[2026 Claude Code 完全整合指南與實戰避坑](https://deep-learning-101.github.io/Blog/ClaudeCode).
 
 ## 📑 目錄 (Table of Contents)
 * [1️⃣ 零信任為什麼重要？尤其在 AI 應用場景](#zero-trust)

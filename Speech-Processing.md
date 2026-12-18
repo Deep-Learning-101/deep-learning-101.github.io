@@ -22,6 +22,8 @@ tags: ["語音處理", "ASR", "TTS"]
 > 現代語音 AI 正加速邁向全雙工即時對話與零樣本聲音克隆。**Deep Learning 101** 精選 LiveKit、Whisper 等開源技術，實測可將端到端語音延遲控制在 300ms 以內，解決會議逐字稿、高抗噪辨識與即時語音 Agent 的企業落地痛點。
 > 中文 ASR 即時轉寫首選 FunASR／Paraformer（中文優化、免切片）；純 CPU 極速轉寫選 VibeVoice-ASR-BitNet（1.58GB，官方稱跑贏 Whisper.cpp）；TTS 低延遲選 Luna-TTS（首包 41.6ms）；零樣本聲音克隆選 CosyVoice／F5-TTS；全雙工即時對話用 LiveKit＋Whisper（實測端到端 300ms 內）。
 
+> **最後查證更新**：2026-12-17。選型結論（FunASR／Paraformer、CosyVoice／F5-TTS、LiveKit）與下方更新快訊同步維護，引用模型數據以各模型官方頁為準。
+>
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
 >- **[Lyria 4 (先產歌曲計畫再生成的旗艦音樂模型，段落與音軌可編輯)](https://deep-learning-101.github.io/Speech-Processing#upd-lyria-4)** `[2026-12-16]` `[音樂生成]` `[多模態]` `[局部編輯]` `[SynthID]`

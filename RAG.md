@@ -33,6 +33,7 @@ tags: ["RAG", "LLM", "Embedding", "實戰指南"]
 **相關文章 I**：2024-07-07：[檢索增強生成 (Retrieval-Augmented Generation, RAG) 不是萬靈丹：檢索增強生成的挑戰與優化技巧](https://blog.twman.org/2024/07/RAG.html)  
 **相關文章 II**：2025-07-16：[臺灣大型語言模型及文字嵌入和重排序模型性能評測與在地化策略分析報告](https://deep-learning-101.github.io/Blog/TW-LLM-Benchmark)  
 **相關文章 III**：2026-04-21：[Sovereign Heuristic Intelligence & Enterprise Logic Defense (主權啟發式情資與企業邏輯防禦系統)](https://deep-learning-101.github.io/SHIELD/)  
+**最後查證更新**：2026-12-17（標題「幻覺壓到 5% 以下」為本站實戰經驗值，內文三層架構與 Bad Case 分析為其支撐，非第三方基準保證）。  
 **🎵 不聽可惜的 NotebookLM Podcast @ Google 🎵** <audio controls style="width:200px; height:20px;"><source src="./notebooklm-mp3/RAG.mp3" type="audio/mpeg"></audio>
 
 ---

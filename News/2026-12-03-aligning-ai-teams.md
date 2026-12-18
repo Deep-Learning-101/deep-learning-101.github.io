@@ -41,7 +41,7 @@ image: /images/2026-12-03-aligning-ai-teams.jpg
 
 ## 延伸閱讀
 
-- [大型語言模型 (LLM) 知識庫](https://deep-learning-101.github.io/Natural-Language-Processing/Large-Language-Model)：本站的 LLM 與 AI Agent 深度整理頁。
+- [大型語言模型 (LLM) 知識庫](https://deep-learning-101.github.io/Large-Language-Model)：本站的 LLM 與 AI Agent 深度整理頁。
 
 ## 更新紀錄
 
