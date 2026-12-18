@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
 - **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
 - **[Lyria 4 (先產歌曲計畫再生成的旗艦音樂模型，段落與音軌可編輯)](https://deep-learning-101.github.io/Speech-Processing#upd-lyria-4)** `[2026-12-16]` `[音樂生成]` `[多模態]` `[局部編輯]` `[SynthID]`
 - **[Gemini Decision 2 (Google 第二代決策模型：原生多模態直接回選項機率、AA 決策指數 79 並列榜首、API 累計逾 300 億次判斷，閉源 API)](https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2)** `[2026-12-16]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[多模態]` `[閉源 API]`
