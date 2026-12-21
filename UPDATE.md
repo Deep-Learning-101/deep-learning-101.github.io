@@ -16,12 +16,15 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
 - **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
 - **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
 - **[GPT-Live-1.2 (OpenAI 全雙工語音加即時影像，邊聽邊說邊看，ChatGPT 付費版預設語音)](https://deep-learning-101.github.io/Speech-Processing#upd-gpt-live-12)** `[2026-12-19]` `[語音對話]` `[全雙工]` `[即時影像]` `[閉源 API]`
 - **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
 - **[SmolSwarm-9B (Hugging Face 自蒸餾隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://deep-learning-101.github.io/AI-Agent#upd-smolswarm-9b)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]`
 - **[Inkling Interaction (Thinking Machines Lab 全雙工即時互動模型，邊聽邊看邊說、同時 fork 背景 Agent 辦事)](https://deep-learning-101.github.io/Speech-Processing#upd-inkling-interaction)** `[2026-12-18]` `[語音對話]` `[全雙工]` `[即時互動]` `[AI Agent]`
+- **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-intellect-4)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
+- **[Nemotron-Labs Cascade-3 (NVIDIA 30B/3B 開放權重 coding Agent 模型，近百萬個 Agent 環境專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-nemotron-cascade-3)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[程式碼生成]`
 - **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
 - **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
 - **[Lyria 4 (先產歌曲計畫再生成的旗艦音樂模型，段落與音軌可編輯)](https://deep-learning-101.github.io/Speech-Processing#upd-lyria-4)** `[2026-12-16]` `[音樂生成]` `[多模態]` `[局部編輯]` `[SynthID]`
