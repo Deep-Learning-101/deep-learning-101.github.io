@@ -263,7 +263,7 @@ AI Agent 的強大不在於單打獨鬥，而在於流程設計。以下精選�
   * **特色**：你電腦上的全天候數位管家。可直接串接 Line、Telegram、WhatsApp 等通訊軟體，接收指令並**實際操作你的電腦**（如整理信箱、操作網頁）。
   * **必讀資源**：
     * [官方簡體中文文件](https://docs.openclaw.ai/zh-CN)
-    * [深度技術與資安風險分析](https://deep-learning-101.github.io/Agent/OpenClaw-Moltbot-Clawdbot)
+    * [深度技術與資安風險分析](https://deep-learning-101.github.io/LLM/OpenClaw-Moltbot-Clawdbot)
     * [白話文分析 ](https://blog.twman.org/2026/02/OpenClaw.html)
     * [ZeroClaw (低功耗部署版)](https://github.com/zeroclaw-labs/zeroclaw)
     * [DeepWiki](https://deepwiki.com/openclaw/openclaw)
@@ -280,6 +280,14 @@ AI Agent 的強大不在於單打獨鬥，而在於流程設計。以下精選�
 ---
 
 #### 2. 複雜工作流與多智能體編排 (Workflow & Multi-Agent)
+<a id="upd-smolswarm-9b"></a>
+* **[SmolSwarm-9B (Hugging Face 用自家成功協作紀錄自蒸餾出的 9B 隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]` `[Qwen3.5]`
+  * **核心優勢**：**Hugging Face 於 12 月 17 日 (美國時間，台北 12 月 18 日) 發布 SmolSwarm-9B，由 Qwen3.5-9B 微調而來，專門訓練來跟自己的複本組隊：多個 Agent 領同一題、在共享非同步留言板貼計畫與部分結果、用 Python 互相驗算，沒有中央指揮者。**訓練採自蒸餾，底座模型四人組隊解 4,703 道競賽數學題，只保留團隊答對且真的有協作的 4,119 份紀錄 (102.4M token) 微調，不需更強的教師模型、無人工示範；資料、訓練與評測程式全公開。
+  * **解決痛點 / 推薦場景**：**解決了「多 Agent 只是把同一顆模型複製貼上，彼此不講話、token 燒四倍」的痛點。**舊方法：靠提示詞要求 Agent 協作，或加一層指揮者模型調度。甜點區：可驗證、能拆解的推理與程式任務，先把「會不會當隊友」訓進權重，再談擴大隊伍；訓練只用四人隊，增益可外推到 8 人與 16 人隊。
+  * **量化基準 (官方自測，尚未獨立複現)**：AoPS-400 四人隊 Team@4 準確率 76.0%，高於未訓練四人隊 67.7% 與同 token 預算單人 65.0%，推導延遲約快 2.5 倍；未訓練過的 SmallMath-600 為 85.2% 對 80.5%。四個訓練過的 Agent 約追平十六個未訓練 Agent，輸出 token 約少 4.7 倍。
+  * **資源**：[模型卡與權重 (Hugging Face)](https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B)
+  * **查證狀態**：授權 Apache 2.0。訓練與評測只有競賽數學，一般對話、程式、多語言與視覺能力微調後未重新評測；訓練與評測皆關閉 thinking 模式，開啟後的表現未知。基準全為發布方在自家 harness 的自測，延遲為 token 量推導值、非實測牆鐘時間。
+
 * **[skill-distill (sybil-solutions：把一次成功的前沿模型工作階段，蒸餾成開源權重模型能照做的技能)](https://github.com/sybil-solutions/skill-distill)** `[2026-11-21 補登]` `[Agent技能]` `[技能蒸餾]` `[開源權重]` `[Claude Code]` `[驗證迴圈]`
   * **核心優勢**：**把「前沿模型做得很好的那一次」變成便宜模型也能重現的做法：老師（Claude Code 或 Codex 等前沿模型）在一次成功的工作階段結束時跑 skill-distill，把做法寫成一份技能；學生（例如 omp 配 DeepSeek-V4.1-Flash 的開源權重模型）在 tmux 的乾淨起始狀態照技能重做、比對輸出，第一次分歧就回頭修技能，每個版本跑三試，直到學生穩定重現。** 關鍵設計有三道防線：技能裡不准放成品輸出（學生必須自己做出來，不是背答案）；轉接器支援 omp、pi、Codex、Claude Code、opencode 五種 harness；最終驗收留給人類，不由機器自己說了算。
   * **解決痛點 / 推薦場景**：**解決了「開源權重小模型跑 Agent 總是差前沿模型一截，但寫死的提示詞又沒人驗證過到底行不行」的痛點。** 舊方法：人工憑感覺寫 SKILL.md，學生照做失敗也不知道是哪句話害的；或直接請前沿模型每次重做，成本與速度都划不來。甜點區：想把團隊裡前沿模型的成功做法複製給便宜的本地模型、或把一次成功的複雜操作沉澱成可重用技能的團隊；以及研究「技能本身能不能被驗證」的人。只適合有明確成功案例的任務：沒有一次做得很好的工作階段就沒有可蒸餾的東西。

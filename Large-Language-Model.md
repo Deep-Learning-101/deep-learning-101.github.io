@@ -35,16 +35,16 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>- **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
+>- **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
+>- **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
+>- **[SmolSwarm-9B (Hugging Face 自蒸餾隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://deep-learning-101.github.io/AI-Agent#upd-smolswarm-9b)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]`
 >- **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
 >- **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
 >- **[Gemini Decision 2 (Google 第二代決策模型：原生多模態直接回選項機率、AA 決策指數 79 並列榜首、API 累計逾 300 億次判斷，閉源 API)](https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2)** `[2026-12-16]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[多模態]` `[閉源 API]`
 >- **[Nemotron 3.5 Decision (NVIDIA 首款決策模型：8.5B 開放權重、不生成文字直接回選項機率，Decision Index 中位延遲約 18 毫秒，OpenMDW 1.1)](https://deep-learning-101.github.io/AI-Agent#upd-nemotron-3-5-decision)** `[2026-12-16]` `[開放權重]` `[OpenMDW-1.1]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[8.5B]`
 >- **[DeepSeek-V4.1-Flash-1214 (平行工具呼叫縮短 Agent 任務時間，Terminal-Bench 4.1 官方公布 61.1，權重 MIT 授權)](https://deep-learning-101.github.io/AI-Agent#upd-deepseek-v41-flash-1214)** `[2026-12-14]` `[開源權重]` `[MIT]` `[AI-Agent]` `[電腦操作]` `[推理模型]`
 >- **[GPT-6.3 Astra (OpenAI 旗艦模型：原生聽音訊、看影片，persistent mode 單一請求可跑數小時至逾一天，API 價不變)](https://deep-learning-101.github.io/AI-Agent#upd-gpt-6-3-astra)** `[2026-12-11]` `[旗艦模型]` `[多模態]` `[AI-Agent]` `[長時任務]` `[閉源 API]`
->- **[Kanana-2-o-1.3b (Kakao：1.53B 全模態小模型同時讀文字、影像與音訊，韓文影像與音訊基準官方公布勝 8B／9B 對手)](https://deep-learning-101.github.io/AI-Agent#upd-kanana-2-o-1.3b)** `[2026-12-11]` `[開源權重]` `[全模態]` `[端側]` `[ASR]` `[1.53B]` `[Kanana-Open-License]`
->- **[Clef 2 (Cloudflare：Qwen4-35B-A3B 底座的決策模型，一次讀文字、JSON 與最多 32 張影像，約 100 毫秒回型別化機率，Apache 2.0)](https://deep-learning-101.github.io/AI-Agent#upd-clef-2)** `[2026-12-11]` `[開源權重]` `[Apache-2.0]` `[決策模型]` `[AI-Agent]` `[多模態]`
->- **[NVIDIA NeurIPS 2026 開放模型統整：Nemotron-Cascade 奪最佳論文獎、14B 推理模型勝 671B 教師模型](https://deep-learning-101.github.io/AI-Agent#upd-nvidia-neurips2026-cascade)** `[2026-12-08]` `[開源權重]` `[NeurIPS 2026]` `[最佳論文]` `[推理模型]` `[14B]` `[NVIDIA Open Model License]`
->- **[Ling 3.2 Flash (螞蟻集團 InclusionAI：560B 旗艦權重落地、每 token 只激活 25B、原生多模態、MIT 授權)](https://deep-learning-101.github.io/AI-Agent#upd-ling-3.2-flash)** `[2026-12-07]` `[開源權重]` `[MIT]` `[多模態]` `[MoE]` `[560B]` `[1M 上下文]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -331,6 +331,30 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
 
 ## LLM
 **🏛️ Large Language Models (大型語言模型)**
+
+<a id="upd-gemini-helium"></a>
+* **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]` `[長上下文]`
+  * **核心優勢**：**Google 於台北時間 12 月 19 日凌晨發布 Gemini Helium，接替 Gemini 4 Hydrogen 成為高吞吐主力模型，定價不變 (輸入每百萬 token 1.50 美元、輸出 7.50 美元)、1M token context，預設思考等級即達 Hydrogen 最高分且輸出 token 少逾 40%。**五段思考等級 (minimal 至 xhigh)，主打高頻工具呼叫、平行子 Agent 與日常複雜任務，發布日即上 Gemini API、AI Studio、Antigravity、Gemini 應用與企業版。
+  * **解決痛點 / 推薦場景**：**解決了「Agent 工作流 token 燒太兇，主力模型又貴又慢」的痛點。**舊方法：所有子任務都叫旗艦模型，輸出冗長、帳單失控。甜點區：大量平行子 Agent、範圍明確的程式修改與除錯、批次知識工作，用同價但少講廢話的主力模型跑量，旗艦只留給最難的推理。
+  * **量化基準 (官方公布與第三方評測並列)**：Artificial Analysis Intelligence Index v5.1 xhigh 為 55 (Hydrogen 為 50)，與 Claude Opus 5.5 同分、每任務成本約其三分之一 (3.80 美元對 11.99 美元，AA 測量)。Google 自測：GraphWalks 長上下文檢索 86.8% 對 Hydrogen 58.5%，Agents' Last Exam 74.3% 對 67.3%，間接提示注入攻擊成功率 1.3% 對 3.7%。代價明確：AA-Omniscience 幻覺率由 Hydrogen 的 8% 升至 xhigh 的 18%，minimal 等級達 59%。
+  * **資源**：[Google 官方發布 (2026-12-18T16:00Z，台北 12-19 00:00)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+  * **查證狀態**：閉源 API 模型、無開放權重，參數量未公布。AA 指數與成本為第三方測量，Google 內部基準 (GraphWalks、TrustyWebBench 等) 為官方自測、尚未獨立複現。幻覺率上升是 AA 實測結果，低思考等級尤其明顯，知識正確性敏感的場景不宜用 minimal 等級裸跑，須配檢索與查證層。
+
+<a id="upd-muse-glimmer-15"></a>
+* **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 或 Mac 跑 1M context)](https://research.meta.ai/blog/muse-glimmer-1-5)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[多模態]` `[Apache-2.0]`
+  * **核心優勢**：**Meta Superintelligence Labs 於台北時間 12 月 19 日凌晨發布 Muse Glimmer 1.5，約 29.6B (官方稱 30B) dense 多模態模型，文字、影像、影片輸入、文字輸出，1M token context，權重以 Apache 2.0 在 Hugging Face 與 dev.meta.ai 同步上架。**全精度加 INT4／NVFP4 兩種量化權重與 DFlash-2 推測解碼 drafter 一併釋出，另開源本地推論引擎 muse-inference (PyTorch、ExecuTorch、Helion)，官方稱 32GB RAM 加 4-bit KV cache 可跑完整 1M context，24GB 級顯卡可跑量化版。
+  * **解決痛點 / 推薦場景**：**解決了「本地 Agent 模型不是太弱就是要雲端 API，資料出不了機器」的痛點。**舊方法：地端小模型工具呼叫不穩、長 context 塞不進消費級硬體。甜點區：資料不能出境的企業內網 coding 與 Agent 工作流、離線環境、成本敏感的高頻子任務，先用本地 30B 擋下大宗流量，硬仗再升級雲端旗艦。
+  * **量化基準 (官方自測，尚未獨立複現)**：xhigh 推理下 DeepSWE v1.1 74.1、Terminal-Bench 4.1-AA 34.9、AutomationBench-AA 65.0；Meta 表中引 Artificial Analysis Intelligence Index v5.0.2 為 34。Artificial Analysis 自行以 v5.1 評測為 31，稱 40B 以下開放權重最高，兩版指數不可混用。弱項明確：AA-Omniscience v1.1 為 -5.9，事實可靠性落後 Qwen4-35B-A3B，知識型問答須外接檢索把關。
+  * **資源**：[Meta Research 官方發布 (2026-12-18 美方日期，台北 12-19 05:16)](https://research.meta.ai/blog/muse-glimmer-1-5)
+  * **查證狀態**：授權 Apache 2.0、無營收門檻，商用條件乾淨。基準多為 Meta 自測或 Meta 引用 Artificial Analysis 數字，官方表與 AA 自評的指數版本不同 (v5.0.2 對 v5.1)，引用時須標版本。32GB 跑滿 1M context 的說法未含約 2.5 至 3.5 GiB runtime 緩衝，實際部署以 32GB 為實務門檻。Meta 未提供官方 API 託管，需自架或用第三方推論商。
+
+<a id="upd-embeddinggemma-biomed"></a>
+* **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像、臨床文字與單細胞資料進同一個 768 維空間，醫院內網離線跑 RAG)](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[多模態]` `[地端部署]`
+  * **核心優勢**：**Google DeepMind 於 12 月 17 日 (官方標示，台北 12 月 18 日) 發布 EmbeddingGemma for Biomedicine，把胸部 X 光、乳房攝影、病理切片等醫學影像、臨床筆記與單細胞基因表現檔案映射進同一個 768 維向量空間，支援搜尋、分類、分群與 RAG。**模組化載入：純文字 270M 參數、文字加影像 440M 參數，統一 checkpoint 740M；上下文 8,192 token，權重記憶體約 550MB 至 880MB，壓縮版 200MB 以下可上手機。
+  * **解決痛點 / 推薦場景**：**解決了「通用向量模型不懂醫學術語與縮寫，病歷資料又不能送出醫院」的雙重痛點。**舊方法：影像與文字各用一套模型、跨模態檢索靠人工對照，或把敏感資料送雲端向量化。甜點區：醫院內網的相似病例搜尋、臨床指引檢索與地端 RAG，搭配 MedGemma 2 做可溯源的檢索層，資料不出機構。
+  * **量化基準 (官方公布，尚未獨立複現)**：官方模型卡 33 項主要生物醫學基準中 32 項勝過對照模型，影像與臨床文字 27 項中 26 項勝過體積近兩倍的 MedSigLIP；合成縱向病歷問答基準上，MedGemma 2 只用它檢索的前五筆紀錄達 95.0% 準確率，接近給全部相關紀錄的 97.4% 上限。
+  * **資源**：[Google 官方發布 (2026-12-17)](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+  * **查證狀態**：權重依 HAI-DEF 使用條款釋出、下載須接受條款，不是 Apache 2.0 無條件開放，商用前核對條款原文。模型只輸出向量、不能生成診斷或治療建議，官方明說原始輸出不得直接用於診斷與處置，醫療應用須自行驗證並符合法規；病歷問答數字來自合成資料基準，公開基準可能高估真實場域表現。
 
 <a id="upd-mistral-5"></a>
 * **[Mistral 5 Nano / Flash Preview (Mistral 與 NVIDIA Nemotron Coalition 共同預訓練的開放權重 MoE，Nano 95B 單張 Hopper GPU 可跑、Flash 422B 對標 DeepSeek 與 Qwen 最新開放模型)](https://mistral.ai/news/mistral-5/)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]` `[資安防禦]`
