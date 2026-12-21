@@ -280,6 +280,14 @@ AI Agent 的強大不在於單打獨鬥，而在於流程設計。以下精選�
 ---
 
 #### 2. 複雜工作流與多智能體編排 (Workflow & Multi-Agent)
+<a id="upd-spannercg"></a>
+* **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%、工具呼叫最高省 65%)](https://www.egov.mn/en/article/google-open-sources-spannercg-to-cut-ai-coding-agent-token-usage-by-up-to-50percent)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[成本效率]` `[MIT]`
+  * **核心優勢**：**Google Cloud 於 12 月 19 日 (美方日期) 開源 Spanner code graph (SpannerCG)，把 repo 的語法結構、符號定義、呼叫路徑與跨 repo 相依關係索引成可查詢圖譜，存進 Google Spanner，透過 MCP 供 coding Agent 查詢，MIT 授權。**平台團隊在 CI/CD 建索引，開發者只在 Claude Code、Google Antigravity 或 Codex 裝外掛；單機評估可用 Spanner Omni 本地版。
+  * **解決痛點 / 推薦場景**：**解決了「Agent 還沒開始改程式，先在找程式碼上燒掉四到六成 token」的痛點。**舊方法：每個 session 用 grep、find 與整檔讀取重新探索 repo，早期載入的原始碼每回合重複計費。甜點區：大型多檔案 repo、團隊共用同一份索引的高頻 coding Agent 工作流。
+  * **量化基準 (官方內部 A/B 測試，尚未獨立複現)**：Google 稱在大型多檔案開源 repo 的內部 A/B 測試中，使用 SpannerCG 的 Agent 最高少用 50% token、最高少 65% 工具呼叫；Google 同時指出，找程式碼通常占對話回合與 token 預算的 40% 至 60%。
+  * **資源**：[發布報導 (引 Google Cloud 部落格)](https://www.egov.mn/en/article/google-open-sources-spannercg-to-cut-ai-coding-agent-token-usage-by-up-to-50percent)
+  * **查證狀態**：50% 與 65% 為 Google 內部測試的最高值而非平均，測試的 repo 數、模型與 harness 未公布，節省幅度隨程式碼結構、語言與推理設定而異。軟體免費，但團隊共用版需付費 Spanner Enterprise 執行個體，總成本須把資料庫費用算進去；圖譜反映上次索引的 commit，未提交的本機修改在同步前查不到。
+
 <a id="upd-smolswarm-9b"></a>
 * **[SmolSwarm-9B (Hugging Face 用自家成功協作紀錄自蒸餾出的 9B 隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]` `[Qwen3.5]`
   * **核心優勢**：**Hugging Face 於 12 月 17 日 (美國時間，台北 12 月 18 日) 發布 SmolSwarm-9B，由 Qwen3.5-9B 微調而來，專門訓練來跟自己的複本組隊：多個 Agent 領同一題、在共享非同步留言板貼計畫與部分結果、用 Python 互相驗算，沒有中央指揮者。**訓練採自蒸餾，底座模型四人組隊解 4,703 道競賽數學題，只保留團隊答對且真的有協作的 4,119 份紀錄 (102.4M token) 微調，不需更強的教師模型、無人工示範；資料、訓練與評測程式全公開。

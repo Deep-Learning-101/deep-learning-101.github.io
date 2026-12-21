@@ -35,6 +35,9 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>- **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
+>- **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-intellect-4)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
+>- **[Nemotron-Labs Cascade-3 (NVIDIA 30B/3B 開放權重 coding Agent 模型，近百萬個 Agent 環境專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-nemotron-cascade-3)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[程式碼生成]`
 >- **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
 >- **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
 >- **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
@@ -42,9 +45,6 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 >- **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
 >- **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
 >- **[Gemini Decision 2 (Google 第二代決策模型：原生多模態直接回選項機率、AA 決策指數 79 並列榜首、API 累計逾 300 億次判斷，閉源 API)](https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2)** `[2026-12-16]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[多模態]` `[閉源 API]`
->- **[Nemotron 3.5 Decision (NVIDIA 首款決策模型：8.5B 開放權重、不生成文字直接回選項機率，Decision Index 中位延遲約 18 毫秒，OpenMDW 1.1)](https://deep-learning-101.github.io/AI-Agent#upd-nemotron-3-5-decision)** `[2026-12-16]` `[開放權重]` `[OpenMDW-1.1]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[8.5B]`
->- **[DeepSeek-V4.1-Flash-1214 (平行工具呼叫縮短 Agent 任務時間，Terminal-Bench 4.1 官方公布 61.1，權重 MIT 授權)](https://deep-learning-101.github.io/AI-Agent#upd-deepseek-v41-flash-1214)** `[2026-12-14]` `[開源權重]` `[MIT]` `[AI-Agent]` `[電腦操作]` `[推理模型]`
->- **[GPT-6.3 Astra (OpenAI 旗艦模型：原生聽音訊、看影片，persistent mode 單一請求可跑數小時至逾一天，API 價不變)](https://deep-learning-101.github.io/AI-Agent#upd-gpt-6-3-astra)** `[2026-12-11]` `[旗艦模型]` `[多模態]` `[AI-Agent]` `[長時任務]` `[閉源 API]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -355,6 +355,22 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
   * **量化基準 (官方公布，尚未獨立複現)**：官方模型卡 33 項主要生物醫學基準中 32 項勝過對照模型，影像與臨床文字 27 項中 26 項勝過體積近兩倍的 MedSigLIP；合成縱向病歷問答基準上，MedGemma 2 只用它檢索的前五筆紀錄達 95.0% 準確率，接近給全部相關紀錄的 97.4% 上限。
   * **資源**：[Google 官方發布 (2026-12-17)](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
   * **查證狀態**：權重依 HAI-DEF 使用條款釋出、下載須接受條款，不是 Apache 2.0 無條件開放，商用前核對條款原文。模型只輸出向量、不能生成診斷或治療建議，官方明說原始輸出不得直接用於診斷與處置，醫療應用須自行驗證並符合法規；病歷問答數字來自合成資料基準，公開基準可能高估真實場域表現。
+
+<a id="upd-intellect-4"></a>
+* **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
+  * **核心優勢**：**Prime Intellect 於 12 月 18 日發布 INTELLECT-4，284B 總參數、13B 啟動的 MoE 模型，由 DeepSeek-V4-Flash-Base 後訓練而成，1M token context，權重以 MIT 授權上架 Hugging Face (BF16 與 MXFP8 兩版)。**它原生訓練成遞迴語言模型 (RLM)：在持久 Python kernel 裡寫程式行動、從程式碼呼叫工具、自行壓縮 context 突破視窗上限、把子任務分派給子 Agent，搭配自家 Prime Agent harness；訓練與評測堆疊 prime-rl、verifiers 一併開源。
+  * **解決痛點 / 推薦場景**：**解決了「長程 Agent 任務跑到一半 context 爆掉、工具呼叫靠聊天迴圈硬撐」的痛點。**舊方法：模型在對話裡逐句呼叫工具，狀態散在對話紀錄。甜點區：需要長時間自主跑的 coding 與辦公自動化任務、想自架開放權重 Agent 的團隊，先用它的原生 harness 評估，再決定是否移植工作流。
+  * **量化基準 (官方自測，尚未獨立複現)**：官方表 14 項基準平均 54.3% (coding 43.2%、知識工作 62.0%)；APEX-Agents 1.1 為 64.3、AutomationBench v1.0.6 為 74.5、HLE-Diamond (純文字) 為 68.3，皆為表中最高；Terminal-Bench 2.1 為 81.0，落後 GLM-5.3 Flash 的 84.3；DeepSWE 1.1 為 58.0，落後 Inkling 2 Small 的 72.1。
+  * **資源**：[Hugging Face 模型卡 (MIT)](https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16)
+  * **查證狀態**：基準為 Prime Intellect 自測，且 INTELLECT-4 在自家 Prime Agent harness 評測、對照模型在各自生產 harness 評測，條件不完全對等，數字不可直接當成模型本體排名。模型為純文字、無多模態；284B 全精度權重需多 GPU 伺服器自架，vLLM 支援在 main 分支、預計進 0.37.0 版。授權 MIT，商用條件乾淨。
+
+<a id="upd-nemotron-cascade-3"></a>
+* **[Nemotron-Labs Cascade-3-30B-A3B (NVIDIA 30B/3B 開放權重 coding Agent 模型，近百萬個 Agent 環境專訓)](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[程式碼生成]`
+  * **核心優勢**：**NVIDIA 於 12 月 18 日在 Hugging Face 上架 Nemotron-Labs Cascade-3，約 31.6B 總參數、每 token 約 3B 啟動的 MoE 模型，1,048,576 token context 設定，OpenMDW 1.1 授權。**它由 Nemotron-3-Nano-30B-A3B-Base 後訓練，方法為 Cascade RL 加多領域 on-policy 蒸餾 (MOPD)，訓練環境擴到近 100 萬個，涵蓋軟體工程、終端機操作、前端 coding、資安與 3D 創作；架構為 52 層混合設計 (23 層 Mamba、23 層 MoE、6 層 attention)。
+  * **解決痛點 / 推薦場景**：**解決了「地端 coding Agent 不是太弱，就是雲端 API 資料出不了門」的痛點。**舊方法：小模型工具呼叫不穩、大模型只能上雲。甜點區：企業內網的 coding 與終端機自動化、資安演練環境，單張 H100 級 GPU 以 vLLM 服務，支援 mini-swe-agent、Claude Code、OpenCode 與 OpenHands 等 harness。
+  * **量化基準 (官方自測，尚未獨立複現)**：Terminal-Bench 2.1 為 85.3，接近 Qwen4-35B-A3B 的 85.7；NL2Repo 55.6 為表中最高；SWE Verified 75.7、CyberGym 74.5、GPQA-Diamond 84.8。弱項明確：HLE (無工具) 僅 15.4，知識型問答不是它的主場。
+  * **資源**：[Hugging Face 模型卡 (OpenMDW-1.1)](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+  * **查證狀態**：所有分數為 NVIDIA 自報，對照模型數字取自各家報告、評測設定不一，技術報告尚未發布。授權為 OpenMDW 1.1 而非 Apache 或 MIT，商用前須讀條款。BF16 權重約 63GB，官方測試硬體為 H100、H200 與 GB200，消費級顯卡未驗證；1M context 為設定上限，長上下文實際品質須以自家工作負載實測。
 
 <a id="upd-mistral-5"></a>
 * **[Mistral 5 Nano / Flash Preview (Mistral 與 NVIDIA Nemotron Coalition 共同預訓練的開放權重 MoE，Nano 95B 單張 Hopper GPU 可跑、Flash 422B 對標 DeepSeek 與 Qwen 最新開放模型)](https://mistral.ai/news/mistral-5/)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]` `[資安防禦]`
