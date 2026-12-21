@@ -22,9 +22,11 @@ tags: ["語音處理", "ASR", "TTS"]
 > 現代語音 AI 正加速邁向全雙工即時對話與零樣本聲音克隆。**Deep Learning 101** 精選 LiveKit、Whisper 等開源技術，實測可將端到端語音延遲控制在 300ms 以內，解決會議逐字稿、高抗噪辨識與即時語音 Agent 的企業落地痛點。
 > 中文 ASR 即時轉寫首選 FunASR／Paraformer（中文優化、免切片）；純 CPU 極速轉寫選 VibeVoice-ASR-BitNet（1.58GB，官方稱跑贏 Whisper.cpp）；TTS 低延遲選 Luna-TTS（首包 41.6ms）；零樣本聲音克隆選 CosyVoice／F5-TTS；全雙工即時對話用 LiveKit＋Whisper（實測端到端 300ms 內）。
 
-> **最後查證更新**：2026-12-17。選型結論（FunASR／Paraformer、CosyVoice／F5-TTS、LiveKit）與下方更新快訊同步維護，引用模型數據以各模型官方頁為準。
->
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
+
+>- **[GPT-Live-1.2 (OpenAI 全雙工語音加即時影像，邊聽邊說邊看，ChatGPT 付費版預設語音)](https://deep-learning-101.github.io/Speech-Processing#upd-gpt-live-12)** `[2026-12-19]` `[語音對話]` `[全雙工]` `[即時影像]` `[閉源 API]`
+
+>- **[Inkling Interaction (Thinking Machines Lab 全雙工即時互動模型，邊聽邊看邊說、同時 fork 背景 Agent 辦事)](https://deep-learning-101.github.io/Speech-Processing#upd-inkling-interaction)** `[2026-12-18]` `[語音對話]` `[全雙工]` `[即時互動]` `[AI Agent]`
 
 >- **[Lyria 4 (先產歌曲計畫再生成的旗艦音樂模型，段落與音軌可編輯)](https://deep-learning-101.github.io/Speech-Processing#upd-lyria-4)** `[2026-12-16]` `[音樂生成]` `[多模態]` `[局部編輯]` `[SynthID]`
 
@@ -113,6 +115,22 @@ tags: ["語音處理", "ASR", "TTS"]
 
 ### 🚀 即時語音對話框架 (Voice Agent Frameworks)
 要在本地端部署極速的語音模型，或是打造像 ChatGPT Voice 一樣能自然對話的 AI，你需要以下這些前沿框架：
+
+<a id="upd-gpt-live-12"></a>
+* **[GPT-Live-1.2 (OpenAI 全雙工語音加即時影像模型，邊聽邊說邊看，ChatGPT 付費版預設語音)](https://openai.com/index/introducing-gpt-live-1-2/)** `[2026-12-19]` `[語音對話]` `[全雙工]` `[即時影像]` `[閉源 API]`
+  * **核心優勢**：**OpenAI 於台北時間 12 月 19 日凌晨發布 GPT-Live-1.2，把全雙工架構從語音擴到即時影像：模型同時聽、說、看手機鏡頭或共享螢幕，不必輪流等對方講完。**已成 ChatGPT Plus、Pro、Business、Enterprise 預設語音模型 (iOS 與 Android 含即時影像與螢幕共享)，同步驅動 Codex 語音，API 同日開放；新增 15 種 ChatGPT 聲音 (含華語) 共 41 種、11 種語言。開發者可用 speech_eagerness 參數調整插話積極度。
+  * **解決痛點 / 推薦場景**：**解決了「語音助理看不到你手邊的東西，只能一句一句猜」的痛點。**舊方法：語音與影像分開處理，指導組裝、填表、看路牌都要使用者口頭描述。甜點區：現場維修與組裝引導、文件與表單陪填、視障者即時導覽、客服邊看螢幕邊教操作。
+  * **量化基準 (官方公布，尚未獨立複現)**：OpenAI 稱五項影像基準中四項高於或追平所有受測模型 (含 ProactiveVideoQA 的 WEB+EGO 子集 50.6%)，五項語音基準中四項最高；部分對照數字來自其他廠商自報、未經獨立驗證。API 定價：語音每分鐘 0.05 美元、加影像 0.07 美元、待機 0.02 美元，按秒計費，後端模型另計。
+  * **資源**：[OpenAI 官方發布 (2026-12-18T16:44Z，台北 12-19 00:44)](https://openai.com/index/introducing-gpt-live-1-2/)；[API 定價](https://developers.openai.com/api/docs/pricing)
+  * **查證狀態**：閉源模型、無開放權重，免費版用的是 GPT-Live-1.2 Quip 而非完整版。官方自承限制：快速動作可能漏看、小字可能讀錯、可能誤判步驟已完成。基準為 OpenAI 自測與引用他廠數字，Artificial Analysis 語音對語音榜單上其總分仍落後領先者，選型時以自家場景實測為準。
+
+<a id="upd-inkling-interaction"></a>
+* **[Inkling Interaction (Thinking Machines Lab 全雙工即時互動模型，邊聽邊看邊說、同時 fork 背景 Agent 辦事，約 410B 總參數／11.6B 啟用)](https://thinkingmachines.ai/news/inkling-interaction/)** `[2026-12-18]` `[語音對話]` `[全雙工]` `[即時互動]` `[AI Agent]` `[多模態]`
+  * **核心優勢**：**Thinking Machines Lab 於台北時間 12 月 18 日開放 Inkling Interaction 有限預覽，模型常駐聆聽語音、影像與螢幕共享，自行判斷何時插話、何時保持安靜，並以 fork-based parallel decoding 把工具呼叫與背景 Agent 任務分支出去平行執行、結果再併回主對話，主線不中斷。**總參數約 410B、啟用約 11.6B，全雙工訓練資料擴大 4 倍至 400B token，音訊 token 率由 20Hz 降至 10Hz。
+  * **解決痛點 / 推薦場景**：**解決了「語音助理一輪一輪等你說完，查資料時整段對話卡住」的痛點。**舊方法：語音辨識、語言模型、語音合成串接，輪次邊界靠外掛規則判斷。甜點區：教學陪練、臨床紀錄、螢幕操作引導等需要「邊看邊說、同時辦事」的場景，互動判斷做進模型本體而非外層鷹架。
+  * **量化基準 (官方公布，尚未獨立複現)**：Artificial Analysis Speech to Speech Index 獨立模式 86.9、加 Inkling 2 後端 87.4，官方表列高於 Gemini 4 Live 的 86.6；開口延遲約 0.55 秒，慢於 Gemini 4 Live 的約 0.41 秒。τ-Banking 獨立模式僅 12.4、加後端升至 34.0，顯示最難的多步驟任務仍靠後端模型。
+  * **資源**：[Thinking Machines Lab 官方發布](https://thinkingmachines.ai/news/inkling-interaction/)；[TechCrunch 報導 (2026-12-18T01:32Z，台北 12-18 09:32)](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+  * **查證狀態**：閉源模型、無開放權重，目前僅美國地區免費 Playground (每次上限 6 分鐘、每日 15 次)，開發者 API 為設計夥伴預覽加候補名單，台灣尚無法使用。基準為官方公布或官方引用 Artificial Analysis 測量，公開 Playground 使用的後端與標題分數的後端配置不同，體驗不等於標題分數。官方自承影片約每秒檢查一次、快速動作可能漏看。
 
 <a id="upd-fish-realtime1-mini"></a>
 * **[Fish Audio Realtime1-Mini (不經逐字稿直接聽原始音訊推理的開放權重全雙工語音 Agent 核心，35B 總參數、每 token 啟用 3B)](https://www.writeble.com/2026/12/15/fish-audio-realtime1-mini-open-weights-raw-audio/)** `[2026-12-15]` `[開放權重]` `[全雙工語音]` `[語音Agent]` `[輪替偵測]` `[社群授權]`
