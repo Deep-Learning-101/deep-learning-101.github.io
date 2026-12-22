@@ -35,6 +35,7 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>- **[GPT-Ada (OpenAI Voyager 邀請制前沿模型，資安自評達 Critical 門檻)](https://deep-learning-101.github.io/Large-Language-Model#upd-gpt-ada-voyager)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
 >- **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
 >- **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-intellect-4)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
 >- **[Nemotron-Labs Cascade-3 (NVIDIA 30B/3B 開放權重 coding Agent 模型，近百萬個 Agent 環境專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-nemotron-cascade-3)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[程式碼生成]`
@@ -44,7 +45,6 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 >- **[SmolSwarm-9B (Hugging Face 自蒸餾隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://deep-learning-101.github.io/AI-Agent#upd-smolswarm-9b)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]`
 >- **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
 >- **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
->- **[Gemini Decision 2 (Google 第二代決策模型：原生多模態直接回選項機率、AA 決策指數 79 並列榜首、API 累計逾 300 億次判斷，閉源 API)](https://deep-learning-101.github.io/AI-Agent#upd-gemini-decision-2)** `[2026-12-16]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[多模態]` `[閉源 API]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -331,6 +331,14 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
 
 ## LLM
 **🏛️ Large Language Models (大型語言模型)**
+
+<a id="upd-gpt-ada-voyager"></a>
+* **[GPT-Ada (OpenAI Voyager 邀請制計畫首款前沿模型，資安能力自評達 Critical 門檻)](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
+  * **核心優勢**：**OpenAI 於 12 月 21 日推出邀請制 Voyager 計畫，首款模型 GPT-Ada (取自 Ada Lovelace) 只開放少數企業與研究機構使用未公開的前沿能力，不進 ChatGPT、無自助 API、無公開定價。**早期測試領域涵蓋晶片設計、核心最佳化、軟體工程、動畫與遊戲、機器人、實體工程、量化研究與物理；部分夥伴經 Codex／API 使用，部分由 OpenAI 研究人員代跑實驗。參數、架構與上下文長度未公布。
+  * **解決痛點 / 推薦場景**：**解決了「最強模型一發布就全民可用，防護跟不上能力」的痛點。**舊方法：公開發布後再補防護與監測。甜點區：能力跨過資安或生物門檻的前沿模型，先以邀請制在真實工作負載驗證價值與風險，再決定公開範圍；一般企業目前買不到，只能把受控釋出當供應商治理的觀察指標。
+  * **量化基準 (官方自測，尚未獨立複現)**：晶片設計任務中，給書面規格與面積上限設計亂序執行 64 位元 RISC-V 核心，最高推理強度下 90% 生成設計通過全部三項驗收，合格設計平均估算吞吐量為參考核心 5.0 倍 (GPT-6.3 Astra 2.1 倍)；SemiAnalysis GDPx 晶片設計部分 37.1 分 (Claude Fable 5.2 為 15.6)。軟體工程案例：一名工程師以約 70 個 GPT-Ada 代理並行兩天，以安全 Rust 從零寫出 Java 引擎，逾 37.5 萬行程式碼與測試、99,162 項追蹤測試通過率逾 98%，repo 已公開並標實驗專案。
+  * **資源**：[OpenAI 官方公告](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596)；[物理應用官方文](https://openai.com/index/gpt-ada-physics/)
+  * **查證狀態**：依 OpenAI Preparedness Framework 自評，GPT-Ada 網路安全能力達 Critical 門檻，生物、化學與 AI 自我改進達 High 門檻，此為廠商自評、無第三方驗證。所有基準為官方公布，晶片吞吐量為估算值。發布時刻依二手時間記錄換算為台北 12 月 21 日 22:08，官方公告未給 UTC 時間戳。可用狀態為邀請預覽，一般使用者與企業無法自行申請取得保證。
 
 <a id="upd-gemini-helium"></a>
 * **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]` `[長上下文]`
