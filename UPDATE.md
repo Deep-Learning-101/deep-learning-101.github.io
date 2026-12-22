@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+- **[GPT-Ada (OpenAI Voyager 邀請制前沿模型，資安自評達 Critical 門檻)](https://deep-learning-101.github.io/Large-Language-Model#upd-gpt-ada-voyager)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
 - **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
 - **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
 - **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
