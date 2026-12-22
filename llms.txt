@@ -19,3 +19,9 @@
 - 作者：TonTon Huang Ph.D.
 - 個人網站：https://www.twman.org/
 - GitHub：https://github.com/Deep-Learning-101
+
+## MCP 伺服器（給 AI 工具查）
+- 端點（Streamable HTTP，免登入、免 API key）：https://deeplearning101-deeplearning101.hf.space/mcp
+- 工具：search_dl101(query, category) — 檢索本站知識庫（LLM、NLP、語音、電腦視覺、大模型安全、AI 快訊），回傳段落與出處連結；查無時明說，不編造。
+- Claude Code 連接：claude mcp add --transport http dl101 https://deeplearning101-deeplearning101.hf.space/mcp
+- 說明頁：https://deep-learning-101.github.io/MCP

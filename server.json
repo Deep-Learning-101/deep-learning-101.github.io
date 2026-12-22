@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Deep-Learning-101/deep-learning-101",
+  "description": "Deep Learning 101 knowledge base MCP server: LLM, RAG, speech, computer vision and AI security notes in Traditional Chinese, with source links",
+  "version": "1.0.0",
+  "websiteUrl": "https://deep-learning-101.github.io/",
+  "repository": {
+    "url": "https://github.com/Deep-Learning-101/deep-learning-101.github.io",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://deeplearning101-deeplearning101.hf.space/mcp"
+    }
+  ]
+}
