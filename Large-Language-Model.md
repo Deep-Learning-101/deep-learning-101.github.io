@@ -35,6 +35,8 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>* **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
+>* **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://deep-learning-101.github.io/AI-Agent#upd-agent-venus)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
 >- **[GPT-Ada (OpenAI Voyager 邀請制前沿模型，資安自評達 Critical 門檻)](https://deep-learning-101.github.io/Large-Language-Model#upd-gpt-ada-voyager)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
 >- **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
 >- **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-intellect-4)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
@@ -43,8 +45,6 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 >- **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
 >- **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
 >- **[SmolSwarm-9B (Hugging Face 自蒸餾隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://deep-learning-101.github.io/AI-Agent#upd-smolswarm-9b)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]`
->- **[Mistral 5 Nano / Flash Preview (與 NVIDIA 共同預訓練的開放權重 MoE，Nano 95B 單卡可跑、Flash 422B)](https://deep-learning-101.github.io/Large-Language-Model#upd-mistral-5)** `[2026-12-17]` `[開放權重]` `[MoE]` `[多模態]` `[主權 AI]`
->- **[NVIDIA Kumo-Labs TLP (表格當新模態餵 LLM，低標籤量 AUROC 較表格編碼器最高高 22%，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-kumo-tlp)** `[2026-12-16]` `[開源權重]` `[表格模型]` `[多模態]` `[Nemotron]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -331,6 +331,14 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
 
 ## LLM
 **🏛️ Large Language Models (大型語言模型)**
+
+<a id="upd-hy41-flash-weights"></a>
+* **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://huggingface.co/tencent/Hy4.1-flash)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
+  * **核心優勢**：**騰訊混元於台北時間 12 月 24 日 12:05 把 Hy4.1 flash 權重公開上架 Hugging Face、ModelScope 與 AtomGit，BF16 版 132 個 safetensors 分片共 440.53 GB，官方 INT4 版約 215 GB，day-0 支援 vLLM 與 SGLang。**總參數 220B (主幹 155.5B、Engram n-gram 嵌入表 63.5B、視覺編碼器 0.43B、DFly2.1 推測解碼草稿模型 0.85B)，每 token 啟用約 12B (文字 11.3B 加視覺 0.43B)，42 層、上下文 1,048,576 token，文字與影像輸入、文字輸出。本次升級重點是把 WorkBuddy 執行環境放進強化學習迴路做後訓練，強化辦公文件、前端生成與電腦操作；API 價格與前代相同，每百萬 token 輸入 0.5 元人民幣、輸出 2 元、快取命中 0.02 元。
+  * **解決痛點 / 推薦場景**：**解決了「會操作電腦的模型只有旗艦價位」的痛點，把螢幕操作能力下放到低啟用參數檔位。**舊方法：用大啟用參數模型硬撐 GUI 操作，或靠腳本逐一對接系統。甜點區：表單填寫、檔案整理、網頁操作等日常辦公自動化，以及想地端部署電腦操作 Agent 的企業；多應用串聯與專業流程官方自承仍在改善中，不宜直接承諾全自動。
+  * **量化基準 (官方公布，尚未獨立複現)**：OSWorld 2.1 電腦操作任務成功率 74.9%，較 Hy4 flash 高 6.8 個百分點 (騰訊官方公布)；官方另稱推理速度快約 25%、總 token 消耗降逾 30%，母群體與測試條件未完整公開。第三方 Arena 觀測顯示每任務成本中位數反而上升，屬非受控觀測，引用時須分開標示。
+  * **資源**：[Hugging Face 權重 tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash)
+  * **查證狀態**：採 Tencent Hy License 1.0，為 Apache 2.0 衍生但非 Apache 2.0：經營 Model-as-a-Service 且集團 12 個月營收逾 5,000 萬美元、或產品月活逾 1 億者，須另行取得書面授權，內部使用為例外。INT4 版仍是伺服器級體量，下載大小不等於執行時顯示記憶體需求。基準數字皆官方公布，尚未獨立複現。
 
 <a id="upd-gpt-ada-voyager"></a>
 * **[GPT-Ada (OpenAI Voyager 邀請制計畫首款前沿模型，資安能力自評達 Critical 門檻)](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`

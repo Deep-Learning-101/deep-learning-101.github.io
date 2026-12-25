@@ -43,6 +43,14 @@ tags: ["AI Agent", "MCP", "開發工具", "LLM"]
 
 ### 🆕 新模型快訊：前沿開源權重模型
 
+<a id="upd-agent-venus"></a>
+* **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
+  * **核心優勢**：**螞蟻集團 Venus 團隊在 Hugging Face 的 inclusionAI 組織下釋出兩款多模態 MoE Agent 模型，台北時間 12 月 23 日晚間被廣泛報導。**125BA6B 以 Qwen3.8-Flash-Next 為底、125B 總參數 6B 啟用，採 Qwen Community License 1.0；35BA3B 以 Qwen4-35B-A3B 為底、35B 總參數 3B 啟用，採 Apache 2.0，上下文 256K。兩者面向工具呼叫、檔案讀寫、瀏覽器與桌面應用操作，訓練目標是沿能力與安全前緣聯合最佳化：授權範圍內完成跨應用流程，越界動作與越權資料存取要擋下。
+  * **解決痛點 / 推薦場景**：**解決了「Agent 能力越強，越容易越權亂碰」的痛點，把權限邊界做進模型訓練而非事後外掛過濾。**舊方法：先衝任務成功率，安全靠外部護欄補。甜點區：需要地端部署跨端 Agent、且能接受自家評測口徑先行驗證的團隊；35B 版授權較乾淨，125B 版商用前須讀 Qwen Community License 條款。
+  * **量化基準 (團隊自測，尚未獨立複現)**：20 項能力基準等權平均，125BA6B 為 68.2、35BA3B 為 64.3，125B 版在 17 項居首、與 35B 版並列 Skill-Use 第一 (76.3%)；MCP-Atlas 89.8、OSWorld-Verified 85.9、Terminal-Bench 2.1 為 88.8。10 項行為安全基準平均 85.6 與 81.6，高於表中最高基線 80.5；但 AuthBench 上攻擊成功率反而高於各自底模，權限預測領先不等於抗攻擊領先。
+  * **資源**：[Hugging Face 權重 inclusionAI/Agent-Venus-125BA6B](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B)
+  * **查證狀態**：全部基準為團隊模型卡自測，未獨立複現；safetensors 中繼資料的參數總數與模型卡標示不一致 (125B 版中繼資料約 180B、35B 版約 56.8B)，採用時以實際檔案為準。團隊明說服務指令經設定核對、端到端 GPU 推理尚未驗證；專案頁互動示範為腳本演示、非真實模型運行紀錄。兩款授權不同，不可一律講成 Apache 2.0。
+
 <a id="upd-nemotron-3-5-decision"></a>
 * **[Nemotron 3.5 Decision (NVIDIA 首款決策模型：8.5B 開放權重、不生成文字直接回選項機率，Decision Index 中位延遲約 18 毫秒，OpenMDW 1.1)](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)** `[2026-12-16]` `[開放權重]` `[OpenMDW-1.1]` `[決策模型]` `[AI-Agent]` `[判斷層]` `[8.5B]`
   * **核心優勢**：**NVIDIA 在 12 月 15 日美國時間發布首款決策模型 Nemotron 3.5 Decision：不生成文字，給狀態 (文字或 JSON)、問題與有限選項，直接回每個選項的機率，低信心可自動升級給大模型或真人。** 8.5B 稠密模型，底座 Mistral Ministral 3 (Apache 2.0)，源自 Nemotron-Labs-Diffusion-8B，雙向注意力，128K 上下文，單一請求最多 512 個問題、每題 256 個選項，訓練逾 1,900 萬筆 (多為合成／開源)。雙模式：快速模式狀態讀一次答全部問題，精準模式 (預設) 每題重讀狀態。託管端點走 `/v1/systemone`，問題型別與 System One 的 noul 格式相同；權重 OpenMDW 1.1 開放，BF16 約 17GB 可地端，NVFP4 約 7.09GB 需 Blackwell FP4；HF、build.nvidia.com 免費端點、OpenRouter、NIM、vLLM／SGLang／llama.cpp 皆可取得，官方另公開 NeMo AutoModel 與 PyTorch 後訓練流程。
