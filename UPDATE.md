@@ -16,6 +16,10 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+* **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
+* **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://deep-learning-101.github.io/AI-Agent#upd-agent-venus)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
+* **[MiniCPM-o 5.5 (面壁智能原生全雙工全模態 Agent 模型，35B-A3B MoE，邊聽邊看邊說同時思考與呼叫工具)](https://deep-learning-101.github.io/Speech-Processing#upd-minicpm-o-55)** `[2026-12-23]` `[全模態]` `[全雙工]` `[AI Agent]` `[端側]`
+* **[ZONOS3-Small (Zyphra 開源語音基礎模型，單一模型統一 TTS、ASR、195 語言翻譯與音訊理解，Apache 2.0)](https://deep-learning-101.github.io/Speech-Processing#upd-zonos3-small)** `[2026-12-22]` `[開放權重]` `[語音]` `[TTS]` `[ASR]` `[Apache 2.0]`
 - **[GPT-Ada (OpenAI Voyager 邀請制前沿模型，資安自評達 Critical 門檻)](https://deep-learning-101.github.io/Large-Language-Model#upd-gpt-ada-voyager)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
 - **[SpannerCG (Google 開源程式碼圖譜 MCP 工具，官方稱 coding Agent token 最高省 50%)](https://deep-learning-101.github.io/AI-Agent#upd-spannercg)** `[2026-12-20]` `[開源工具]` `[MCP]` `[AI Agent]` `[MIT]`
 - **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
