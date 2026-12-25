@@ -24,6 +24,10 @@ tags: ["語音處理", "ASR", "TTS"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>* **[MiniCPM-o 5.5 (面壁智能原生全雙工全模態 Agent 模型，35B-A3B MoE，邊聽邊看邊說同時思考與呼叫工具)](https://deep-learning-101.github.io/Speech-Processing#upd-minicpm-o-55)** `[2026-12-23]` `[全模態]` `[全雙工]` `[AI Agent]` `[端側]`
+
+>* **[ZONOS3-Small (Zyphra 開源語音基礎模型，單一模型統一 TTS、ASR、195 語言翻譯與音訊理解，Apache 2.0)](https://deep-learning-101.github.io/Speech-Processing#upd-zonos3-small)** `[2026-12-22]` `[開放權重]` `[語音]` `[TTS]` `[ASR]` `[Apache 2.0]`
+
 >- **[GPT-Live-1.2 (OpenAI 全雙工語音加即時影像，邊聽邊說邊看，ChatGPT 付費版預設語音)](https://deep-learning-101.github.io/Speech-Processing#upd-gpt-live-12)** `[2026-12-19]` `[語音對話]` `[全雙工]` `[即時影像]` `[閉源 API]`
 
 >- **[Inkling Interaction (Thinking Machines Lab 全雙工即時互動模型，邊聽邊看邊說、同時 fork 背景 Agent 辦事)](https://deep-learning-101.github.io/Speech-Processing#upd-inkling-interaction)** `[2026-12-18]` `[語音對話]` `[全雙工]` `[即時互動]` `[AI Agent]`
@@ -115,6 +119,22 @@ tags: ["語音處理", "ASR", "TTS"]
 
 ### 🚀 即時語音對話框架 (Voice Agent Frameworks)
 要在本地端部署極速的語音模型，或是打造像 ChatGPT Voice 一樣能自然對話的 AI，你需要以下這些前沿框架：
+
+<a id="upd-minicpm-o-55"></a>
+* **[MiniCPM-o 5.5 (面壁智能原生全雙工全模態 Agent 模型，35B-A3B MoE，邊聽邊看邊說同時思考與呼叫工具)](https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/)** `[2026-12-23]` `[全模態]` `[全雙工]` `[AI Agent]` `[端側]`
+  * **核心優勢**：**面壁智能與 OpenBMB 於 12 月 23 日北京 TechDay 發布 MiniCPM-o 5.5，官方定位為原生全雙工全模態 Agent：持續接收音訊與影像的同時說話、思考並呼叫工具，不必切成一問一答回合。**35B 總參數、約 3B 啟用的 MoE；OmniAgent-Flow 安排不等長思考片段與工具呼叫盡量不中斷對話，DuFlex 設定追蹤對象與說話時機；LES 2.0 端側加速宣稱在 M4 iPad 本地流暢運行，記憶體占用由 42.4 GiB 降至 7.58 GiB、P95 幀級決策延遲由 2.28 秒降至 0.88 秒 (廠商公布)。同步釋出 CPM-o Desktop 桌面 Agent 框架，可連接 Codex、Claude Code 等 harness 在背景處理任務。
+  * **解決痛點 / 推薦場景**：**解決了「即時語音模型只會聊天，要做事就得停下來切換」的痛點。**舊方法：語音對話與工具執行分開串接。甜點區：遠端協助、即時巡檢、會議即時查詢等邊看邊做的場景；涉及嚴謹審批的工具動作仍須應用側設確認點與權限邊界，持續音訊影像的隱私授權須先處理。
+  * **量化基準 (官方公布，尚未獨立複現)**：Omni-StreamingEval 75.1、FDB v1.5 為 88.3、tau-Voice 87.7；自建 OmniLiveAct 工具使用基準 37，對照 Gemini 4 Live 的 6.3 (自建基準、對照條件未公開)。官方宣稱刷新開源全雙工全模態 SOTA、為 100B 以下最強全模態模型，屬廠商自述。
+  * **資源**：[發布整理與官方說法核對](https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/)
+  * **查證狀態**：本日釋出的是 API、線上體驗與桌面框架，權重、程式碼與部署指南標示即將發布，開源授權與權重日期未公布，不可講成已可下載自架。端側原型尚未包含完整工具呼叫能力；vLLM 支援 PR 仍在審查，完整雙工推理支援未完成。基準與端側數字皆廠商公布，硬體與測試條件未完整公開。
+
+<a id="upd-zonos3-small"></a>
+* **[ZONOS3-Small (Zyphra 開源語音基礎模型，單一模型統一 TTS、ASR、195 語言翻譯與音訊理解，Apache 2.0)](https://www.zyphra.com/our-work/zonos3-small)** `[2026-12-22]` `[開放權重]` `[語音]` `[TTS]` `[ASR]` `[Apache 2.0]`
+  * **核心優勢**：**Zyphra 釋出 ZONOS3-Small，61B 總參數、3.9B 啟用的 latent-MoE (256 experts、top-8)，48 層 Gated DeltaNet 加 global attention，配 44.1 kHz ZAC 1 codec，Apache 2.0 授權。**單一模型統一 TTS、ASR、195 語言翻譯、音訊理解與 tool use (100+ 語言)；HF 權重、GitHub runtime、day-0 SGLang 與開放訓練資料集同步釋出。目前為 base checkpoint，post-trained 版待後續。
+  * **解決痛點 / 推薦場景**：**解決了「語音管線要拼 ASR、翻譯、TTS 三套模型，介面與授權各談各的」的痛點。**舊方法：多模型串接、錯誤逐段累積。甜點區：需要地端部署多語言語音管線、且有伺服器級硬體的團隊；BF16 約 140 GiB、需 2 張 H100，8-bit 量化 58 GB 可單卡 H100，端側裝置跑不動。
+  * **量化基準 (官方自家 ZTTS2-Eval，尚未獨立複現)**：clean set WER 4.84% (官方稱 23 個全覆蓋系統中最低)，in-the-wild 4.7% (第二)；Big Bench Audio 79.4%。
+  * **資源**：[官方頁](https://www.zyphra.com/our-work/zonos3-small)；[Hugging Face 權重 (Apache 2.0)](https://huggingface.co/Zyphra/ZONOS3-Small)
+  * **查證狀態**：基準為官方自家評測，未獨立複現；base checkpoint 未經 post-training，直接當產品用須自行對齊與測試。官方頁標示 12 月 22 日，確切發布時刻查不到，台北落點以官方日期認定。
 
 <a id="upd-gpt-live-12"></a>
 * **[GPT-Live-1.2 (OpenAI 全雙工語音加即時影像模型，邊聽邊說邊看，ChatGPT 付費版預設語音)](https://openai.com/index/introducing-gpt-live-1-2/)** `[2026-12-19]` `[語音對話]` `[全雙工]` `[即時影像]` `[閉源 API]`
