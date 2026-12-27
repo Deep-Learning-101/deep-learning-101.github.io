@@ -35,6 +35,7 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>* **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://deep-learning-101.github.io/Large-Language-Model#upd-ling-33-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
 >* **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
 >* **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://deep-learning-101.github.io/AI-Agent#upd-agent-venus)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
 >- **[GPT-Ada (OpenAI Voyager 邀請制前沿模型，資安自評達 Critical 門檻)](https://deep-learning-101.github.io/Large-Language-Model#upd-gpt-ada-voyager)** `[2026-12-21]` `[前沿模型]` `[AI Agent]` `[受控釋出]` `[晶片設計]`
@@ -44,7 +45,6 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 >- **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
 >- **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
 >- **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
->- **[SmolSwarm-9B (Hugging Face 自蒸餾隊友模型，四個 Agent 無指揮者靠留言板分工，Apache 2.0 全開放配方)](https://deep-learning-101.github.io/AI-Agent#upd-smolswarm-9b)** `[2026-12-18]` `[開放權重]` `[多 Agent]` `[自蒸餾]` `[Apache-2.0]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -331,6 +331,14 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
 
 ## LLM
 **🏛️ Large Language Models (大型語言模型)**
+
+<a id="upd-ling-33-flash"></a>
+* **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://huggingface.co/inclusionAI/Ling-3.3-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
+  * **核心優勢**：**inclusionAI 於 12 月 25 日公開 Ling-3.3-flash 權重，MIT 授權、無營收門檻，文字、影像、影片輸入，上下文 1,048,576 token。**72 層混合線性 MoE (63 層 Kimi Delta Attention 加 9 層壓縮稀疏注意力)，512 個路由專家每 token 啟用 8 個加 1 個共享專家，總參數模型卡標 560B、張量統計約 564.5B，每 token 啟用 25B。FP8 權重 53 個分片共約 566.7 GB，官方 SGLang 配方為 8 張 141GB 級 GPU (H200 或 B200) 或 4 張 GB300，另有投機解碼草稿模型 Ling-3.3-flash-dspark。
+  * **解決痛點 / 推薦場景**：**解決了「開放權重旗艦常附自訂授權與營收門檻，法務審查成本高」的痛點。**舊方法：用自訂授權模型要逐條談商用條件，或退回閉源 API。甜點區：已有資料中心級多卡節點、要地端部署長上下文多模態的企業；它不是單卡模型，啟用參數 25B 不代表記憶體需求小，總參數決定權重體量。
+  * **量化基準 (官方公布，尚未獨立複現)**：Artificial Analysis Intelligence Index v5.1.1 為 41，較同規模 Ling-3.2-flash 的 30 高 11 分 (模型卡公布)；Terminal-Bench-Science 0.1 為 39.0%、HLE Diamond 為 37.1。模型卡同時揭露 SkillsBench 修改 32/87 題、Toolathlon 修改 28/108 題，該兩項分數不可與他人同表直接比較；其表內 FrontierCode-AA 2.0 為 23.9，程式能力明顯弱於閉源旗艦。
+  * **資源**：[Hugging Face 權重 inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)
+  * **查證狀態**：基準數字全為 inclusionAI 公布，尚未獨立複現，部分題目經修改已於模型卡揭露。倉庫 12 月 24 日建立、模型卡 12 月 25 日定版。MIT 只解決能不能用，566.7 GB 權重與八卡配方決定跑不跑得動，兩件事要分開評估。
 
 <a id="upd-hy41-flash-weights"></a>
 * **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://huggingface.co/tencent/Hy4.1-flash)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
