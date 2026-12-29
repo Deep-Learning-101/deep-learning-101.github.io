@@ -16,6 +16,7 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+* **[MAGI-2 開放權重 (Sand AI 482B 音視訊生成模型，畫面與聲音同一趟生成，非商用授權)](https://deep-learning-101.github.io/Computer-Vision#upd-magi-2-weights)** `[2026-12-28]` `[開放權重]` `[影片生成]` `[音視訊]` `[MoE]`
 * **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://deep-learning-101.github.io/Large-Language-Model#upd-ling-33-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
 * **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
 * **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://deep-learning-101.github.io/AI-Agent#upd-agent-venus)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
