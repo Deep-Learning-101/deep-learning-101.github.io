@@ -24,6 +24,7 @@ service_type: AI Consulting
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>- **[MAGI-2 開放權重 (Sand AI 482B 音視訊生成模型，畫面與聲音同一趟生成，非商用授權)](https://huggingface.co/sand-ai/MAGI-2)** `[2026-12-28]` `[開放權重]` `[影片生成]` `[音視訊]` `[MoE]`
 >- **[Molmo 3 (Ai2：開源 3D 視覺語言模型、4B／8B、Depth-Eval 83.0 勝 Gemini 4 Argon、指向加分割同一顆模型)](https://huggingface.co/blog/allenai/molmo3)** `[2026-12-03]` `[開源權重]` `[Apache 2.0]` `[3D 視覺]` `[VLM]` `[分割]`
 >- **[VisionPsy2 (Tether AI Research：850M／490M 端側視覺語言模型、26 項基準平均 69.30、手機 4 秒內回覆)](https://huggingface.co/blog/qvac/visionpsy2-blog)** `[2026-12-03]` `[開源權重]` `[Apache 2.0]` `[端側]` `[VLM]` `[輕量]`
 >- **[Ming-Image-0.2-Design (Ant Group inclusionAI：6B 設計專用文生圖、開源權重第一、複雜構圖與文字渲染、圖層拆到字元級)](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design)** `[2026-11-26]` `[開源權重]` `[MIT]` `[文生圖]` `[設計]` `[6B]` `[AA-Image-T2I 1095]`
@@ -769,6 +770,14 @@ service_type: AI Consulting
 ### 1. 影片生成大模型 (Video Generation)
 突破硬體極限與時長限制，帶來電影級的視覺理解。
 
+<a id="upd-magi-2-weights"></a>
+* **[MAGI-2 開放權重 (Sand AI 482B 音視訊生成模型，畫面與聲音同一趟生成，非商用授權)](https://huggingface.co/sand-ai/MAGI-2)** `[2026-12-28]` `[開放權重]` `[影片生成]` `[音視訊]` `[MoE]`
+  * **核心優勢**：**Sand AI 於台北時間 12 月 28 日 23:57 前後在 Hugging Face 上架 MAGI-2 基礎模型權重，推論程式同步公開於 GitHub；482B 總參數、每 token 約啟用 27B 的 MoE 擴散 Transformer，在同一趟生成裡同時產出影片與同步聲音，不是先做無聲片再配音。**開放版可生成 540p／720p；11 月託管版宣稱的 1080p、30 秒規格未隨權重釋出。擴散 Transformer 本體約 965 GB，加上文字編碼器與 VAE 等組件，整包下載約 1.02 TB，官方明載需 8 張約 240 GB 顯存的 GPU，80 GB 與 141 GB 卡裝不下。
+  * **解決痛點 / 推薦場景**：**解決了「影片生成與聲音生成分兩套管線、口型與環境聲對不齊」的痛點。**舊方法：先生成無聲影片，再用配音與音效模型後製，同步靠人工對齊。甜點區：有研究級 GPU 叢集、做原生音視訊生成研究或非商用創作實驗的團隊；一般企業自架評估先過授權與硬體兩關，兩關都比模型本身硬。
+  * **量化基準**：模型卡未附獨立基準數字，承諾的技術報告尚未發布；目前可核對的是參數、檔案體積與硬體門檻，品質主張來自官方 11 月發布材料，尚未獨立複現。
+  * **資源**：[Hugging Face 權重](https://huggingface.co/sand-ai/MAGI-2)、[授權全文](https://huggingface.co/sand-ai/MAGI-2/blob/main/LICENSE)、[GitHub 推論程式](https://github.com/SandAI-org/MAGI-2)
+  * **查證狀態**：授權為 MAGI Model Community License Agreement v1.0，非商用免費；任何營利組織的使用（包含內部評估）與託管服務都須另簽書面授權，且不得用權重或輸出訓練、蒸餾其他模型，授權文件落款日期為 12 月 29 日、晚於權重上架一日。「開源」一詞與授權實質有落差，本條以授權全文為準。社群量化版已出現但非官方釋出，品質未驗證。
+
 <a id="upd-vidu-s3"></a>
 * **[Vidu S3 (生數科技：即時 1080p 影片模型家族、Avatar 口說互動角色加 Editing 即時影片編輯、權重已釋出)](https://huggingface.co/GensPI/Vidu-S3)** `[2026-12-07]` `[開源權重]` `[即時影片]` `[1080p]` `[Avatar]` `[影片編輯]` `[MoE]` `[自訂授權]`
   * **核心優勢**：**生數科技與清華大學的 Vidu S3：即時 1080p 影片模型家族，Avatar 讓角色邊說話邊動作、可中途下指令改動作，Editing 對直播或錄影即時改裝扮、道具與場景，兩款皆支援離線生成。** Avatar Pro 為 133B 總參數、24B 激活的 MoE，Editing Pro 為 125B 總參數、16B 激活的 MoE，另有 19B 與 12.8B 的 Mini 密集版；四款共用任務專屬 refiner (Avatar 13B、Editing 6B，皆 INT8) 與 LightVAE 解碼器；權重以 W4A8／INT8 量化版釋出，論文與推論程式碼同步公開。
@@ -1092,13 +1101,13 @@ service_type: AI Consulting
 * **[Logics-Parsing (含 Omni/v2)](https://github.com/alibaba/Logics-Parsing)** `[2026-03]` 🔥
   * **核心優勢**：阿里開源的端對端 (End-to-End) 文件解析王者。採用單一模型架構，完全拋棄了傳統複雜的多階段 Pipeline。
   * **解決痛點**：能直接將圖片轉換為帶有邏輯標籤的「結構化乾淨 HTML」。不僅能看懂高難度的排版，連複雜的數理公式、甚至化學結構式都能智慧識別並精準轉成 SMILES 格式，是目前建立企業 RAG 知識庫的最強清洗方案。
-* **Donut (2022)**：OCR-free Document Understanding Transformer。不依賴底層 OCR 引擎的文檔理解架構。[📄 arXiv:2111.15664](https://arxiv.org/abs/2111.15664)
+* **Donut (2022)**：OCR-free Document Understanding Transformer。不依賴底層 OCR 引擎的文檔理解架構。[📄 arXiv:2111.15664](./donut.md)
 * **Nougat (2023)**：Neural Optical Understanding for Academic Documents。Meta 推出的學術文獻解析神器，能完美處理論文中的數學公式與排版。[📄 arXiv:2308.13418](https://facebookresearch.github.io/nougat/)
 
 ### 2. 版面分析與視覺預訓練模型 (Layout Analysis & Pre-training)
-* **LayoutParser (2021)**：基於深度學習的文檔版面分析統一工具包，提供強大的開箱即用 API。[📄 arXiv:2103.15348](https://arxiv.org/abs/2103.15348)
-* **DiT (2022)**：Document Image Transformer。專為文檔影像設計的自監督預訓練模型，大幅提升下游任務效能。[📄 arXiv:2203.02378](https://arxiv.org/abs/2203.02378)
-* **TrOCR (2021)**：微軟提出的 Transformer-based OCR 模型，首創結合預訓練影像與語言模型的文字識別架構。[📄 arXiv:2109.10282](https://arxiv.org/abs/2109.10282)
+* **LayoutParser (2021)**：基於深度學習的文檔版面分析統一工具包，提供強大的開箱即用 API。[📄 arXiv:2103.15348](./LayoutParser.md)
+* **DiT (2022)**：Document Image Transformer。專為文檔影像設計的自監督預訓練模型，大幅提升下游任務效能。[📄 arXiv:2203.02378](./DiT.md)
+* **TrOCR (2021)**：微軟提出的 Transformer-based OCR 模型，首創結合預訓練影像與語言模型的文字識別架構。[📄 arXiv:2109.10282](./TrOCR.md)
 
 <details>
 <summary><strong>📚 經典 LayoutLM 家族系列 (點擊展開)</strong></summary>
@@ -1113,10 +1122,10 @@ service_type: AI Consulting
 
 ### 3. 場景文字辨識 (Scene Text Recognition)
 專門對付自然場景中形狀扭曲、光影複雜的文字辨識。
-* **ABINet (2021)**：主打「像人類一樣閱讀」，結合語言模型進行視覺特徵的迭代糾錯。[📄 arXiv:2103.06495](https://arxiv.org/abs/2103.06495)
-* **ABINet++ (2022)**：ABINet 的進化版，強化了文字定位與語言建模的交互深度。[📄 arXiv:2211.10578](https://arxiv.org/abs/2211.10578)
-* **ABCNet v2 (2021)**：自適應貝茲曲線網路 (Adaptive Bezier-Curve Network)，專治任意形狀的彎曲文字與招牌。[📄 arXiv:2105.03620](https://arxiv.org/abs/2105.03620)
-* **SVTR (2022)**：單一視覺模型的場景文字識別，捨棄了複雜的 RNN 架構，在推論速度與準確率上取得雙優。[📄 arXiv:2205.00159](https://arxiv.org/abs/2205.00159)
+* **ABINet (2021)**：主打「像人類一樣閱讀」，結合語言模型進行視覺特徵的迭代糾錯。[📄 arXiv:2103.06495](./ABINet.md)
+* **ABINet++ (2022)**：ABINet 的進化版，強化了文字定位與語言建模的交互深度。[📄 arXiv:2211.10578](./ABINet%2B%2B.md)
+* **ABCNet v2 (2021)**：自適應貝茲曲線網路 (Adaptive Bezier-Curve Network)，專治任意形狀的彎曲文字與招牌。[📄 arXiv:2105.03620](./ABCNet_v2.md)
+* **SVTR (2022)**：單一視覺模型的場景文字識別，捨棄了複雜的 RNN 架構，在推論速度與準確率上取得雙優。[📄 arXiv:2205.00159](./SVTR.md)
 
 ---
 
