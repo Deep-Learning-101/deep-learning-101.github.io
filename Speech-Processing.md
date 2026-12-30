@@ -24,6 +24,8 @@ tags: ["語音處理", "ASR", "TTS"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>* **[LLaDA3.0-Live (螞蟻 inclusionAI 7.9B 中英全雙工語音模型，邊聊邊把任務交給背景 Agent)](https://deep-learning-101.github.io/Speech-Processing#upd-llada30-live)** `[2026-12-28]` `[全雙工]` `[語音對語音]` `[開放權重]` `[任務委派]`
+
 >* **[MiniCPM-o 5.5 (面壁智能原生全雙工全模態 Agent 模型，35B-A3B MoE，邊聽邊看邊說同時思考與呼叫工具)](https://deep-learning-101.github.io/Speech-Processing#upd-minicpm-o-55)** `[2026-12-23]` `[全模態]` `[全雙工]` `[AI Agent]` `[端側]`
 
 >* **[ZONOS3-Small (Zyphra 開源語音基礎模型，單一模型統一 TTS、ASR、195 語言翻譯與音訊理解，Apache 2.0)](https://deep-learning-101.github.io/Speech-Processing#upd-zonos3-small)** `[2026-12-22]` `[開放權重]` `[語音]` `[TTS]` `[ASR]` `[Apache 2.0]`
@@ -119,6 +121,14 @@ tags: ["語音處理", "ASR", "TTS"]
 
 ### 🚀 即時語音對話框架 (Voice Agent Frameworks)
 要在本地端部署極速的語音模型，或是打造像 ChatGPT Voice 一樣能自然對話的 AI，你需要以下這些前沿框架：
+
+<a id="upd-llada30-live"></a>
+* **[LLaDA3.0-Live (螞蟻 inclusionAI 7.9B 中英全雙工語音模型，邊聊邊把任務交給背景 Agent)](https://huggingface.co/inclusionAI/LLaDA3.0-Live)** `[2026-12-28]` `[全雙工]` `[語音對語音]` `[開放權重]` `[任務委派]`
+  * **核心優勢**：**螞蟻集團 inclusionAI 於台北時間 12 月 28 日晚間釋出 LLaDA3.0-Live：Thinker 為 7.9B MoE、每 token 約啟用 1.3B，負責對話狀態與控制事件；Talker 把文字流式轉成語音。對話中遇到搜尋、電腦操作等複雜任務，模型把工作委派給外部背景 Agent，自己繼續陪使用者聊天，任務完成再回報。**Thinker 以塊擴散自投機解碼降低延遲，平均每輪前向生成約 2.63 個 token；權重約 22.1 GB，官方建議 NVIDIA GPU 顯存大於 24 GB。
+  * **解決痛點 / 推薦場景**：**解決了「語音助理一接任務就沉默、使用者只能乾等」的痛點。**舊方法：助理呼叫工具期間停止對話，或把使用者晾在等待音裡。甜點區：中英雙語客服、車載與陪伴型語音介面；只支援中文與英文，複雜推理靠外部後端，導入時要把委派邊界與失敗回報一起設計。
+  * **量化基準（官方公布，尚未獨立複現）**：Artificial Analysis 對話動態 94.3 分，官方圖表中為開放模型最高，落後閉源的 GPT-Live 97.3 與 Gemini 3.8 Live 96.1；Full-Duplex-Bench v3 任務委派 Pass@1 53.0%，三種後端同分；打斷後平均 0.60 秒停話、打斷結束後 0.99 秒接話。
+  * **資源**：[Hugging Face 權重](https://huggingface.co/inclusionAI/LLaDA3.0-Live)、[論文 arXiv:2612.44721](https://arxiv.org/abs/2612.44721v1)
+  * **查證狀態**：授權不完整：推論程式碼與 Thinker 附 Apache 2.0，但 Talker 與 router 未附授權檔、模型卡無授權標籤，商用前須向官方確認整包權重條款，不能宣稱整包 Apache 2.0。基準為官方自報，託管 API 延遲不含網路來回時間；官方亦承認會聽錯姓名數字、誤判打斷時機。檢查點含自訂 Python 程式碼，載入前應審閱並固定版本。
 
 <a id="upd-minicpm-o-55"></a>
 * **[MiniCPM-o 5.5 (面壁智能原生全雙工全模態 Agent 模型，35B-A3B MoE，邊聽邊看邊說同時思考與呼叫工具)](https://www.allagent.wiki/blog/minicpm-o-5-5-omni-agent-techday-20261223/)** `[2026-12-23]` `[全模態]` `[全雙工]` `[AI Agent]` `[端側]`
