@@ -16,6 +16,8 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+* **[Look Ahead Together, Act Locally (台大與 NVIDIA 共享預測 Brain 多機器人協作，ICLR 2027)](https://deep-learning-101.github.io/Computer-Vision#upd-look-ahead-together)** `[2026-12-29]` `[多機器人]` `[具身智慧]` `[共享預測]` `[ICLR 2027]`
+* **[LLaDA3.0-Live (螞蟻 inclusionAI 7.9B 中英全雙工語音模型，邊聊邊把任務交給背景 Agent)](https://deep-learning-101.github.io/Speech-Processing#upd-llada30-live)** `[2026-12-28]` `[全雙工]` `[語音對語音]` `[開放權重]` `[任務委派]`
 * **[MAGI-2 開放權重 (Sand AI 482B 音視訊生成模型，畫面與聲音同一趟生成，非商用授權)](https://deep-learning-101.github.io/Computer-Vision#upd-magi-2-weights)** `[2026-12-28]` `[開放權重]` `[影片生成]` `[音視訊]` `[MoE]`
 * **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://deep-learning-101.github.io/Large-Language-Model#upd-ling-33-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
 * **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
