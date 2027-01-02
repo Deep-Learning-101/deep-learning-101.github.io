@@ -35,6 +35,8 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 
 > ### 📅 [更新快訊](https://deep-learning-101.github.io/UPDATE)
 
+>* **[LLaDA3.0-Air-Preview (螞蟻 inclusionAI 124B-A5.5B 視覺語言模型，同一組權重自推測解碼，MIT 開放權重)](https://deep-learning-101.github.io/Large-Language-Model#upd-llada30-air-preview)** `[2026-12-30]` `[視覺語言模型]` `[推測解碼]` `[塊擴散]` `[開放權重]`
+>* **[Xing4.1-Flash (中國電信 285B-A17B MoE，昇騰 910C 訓練、1M 上下文，Apache 2.0 開放權重)](https://deep-learning-101.github.io/Large-Language-Model#upd-xing41-flash)** `[2026-12-30]` `[MoE]` `[Agent 寫程式]` `[長上下文]` `[開放權重]`
 >* **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://deep-learning-101.github.io/Large-Language-Model#upd-ling-33-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
 >* **[Hy4.1 flash 開放權重 (騰訊混元 220B 總參數、約 12B 啟用的多模態 MoE，1M 上下文，BF16 與 INT4 權重同日上架)](https://deep-learning-101.github.io/Large-Language-Model#upd-hy41-flash-weights)** `[2026-12-24]` `[開放權重]` `[多模態]` `[MoE]` `[電腦操作]`
 >* **[Agent-Venus-125BA6B 與 35BA3B (螞蟻集團 inclusionAI 開源多模態 MoE Agent 模型，主打權限邊界內的跨端操作)](https://deep-learning-101.github.io/AI-Agent#upd-agent-venus)** `[2026-12-23]` `[開放權重]` `[AI Agent]` `[多模態]` `[權限治理]`
@@ -43,8 +45,6 @@ tags: ["LLM", "AI Agent", "RAG", "Fine-tuning"]
 >- **[INTELLECT-4 (Prime Intellect 284B/13B 原生遞迴語言模型，MIT 全開放，長程 Agent 專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-intellect-4)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[MIT]`
 >- **[Nemotron-Labs Cascade-3 (NVIDIA 30B/3B 開放權重 coding Agent 模型，近百萬個 Agent 環境專訓)](https://deep-learning-101.github.io/Large-Language-Model#upd-nemotron-cascade-3)** `[2026-12-18]` `[開放權重]` `[AI Agent]` `[MoE]` `[程式碼生成]`
 >- **[Gemini Helium (Google 高吞吐主力模型，同價接替 Hydrogen，預設輸出 token 少逾 40%、AA 指數 55)](https://deep-learning-101.github.io/Large-Language-Model#upd-gemini-helium)** `[2026-12-19]` `[閉源 API]` `[AI Agent]` `[成本效率]`
->- **[Muse Glimmer 1.5 (Meta 30B dense 多模態本地 Agent 模型，Apache 2.0 全開放，單張消費級 GPU 跑 1M context)](https://deep-learning-101.github.io/Large-Language-Model#upd-muse-glimmer-15)** `[2026-12-19]` `[開放權重]` `[本地部署]` `[AI Agent]` `[Apache-2.0]`
->- **[EmbeddingGemma for Biomedicine (Google DeepMind 開放生物醫學向量模型，醫學影像與臨床文字同空間，醫院內網離線 RAG)](https://deep-learning-101.github.io/Large-Language-Model#upd-embeddinggemma-biomed)** `[2026-12-18]` `[向量檢索]` `[RAG]` `[醫療 AI]` `[地端部署]`
 >- 👉 **[看全部更新 →](https://deep-learning-101.github.io/UPDATE)**（本頁快訊只列最新 10 則，完整更新紀錄在 UPDATE 頁）
 
 ---
@@ -331,6 +331,22 @@ SLM 是實現數據絕對隱私與端側斷網運行的首選。 在 8GB 記憶�
 
 ## LLM
 **🏛️ Large Language Models (大型語言模型)**
+
+<a id="upd-llada30-air-preview"></a>
+* **[LLaDA3.0-Air-Preview (螞蟻 inclusionAI 124B-A5.5B 視覺語言模型，同一組權重自推測解碼，MIT 開放權重)](https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30)** `[2026-12-30]` `[視覺語言模型]` `[推測解碼]` `[塊擴散]` `[開放權重]`
+  * **核心優勢**：**螞蟻 inclusionAI 於台北時間 12 月 30 日 16:16 在 Hugging Face 公開 LLaDA3.0-Air-Preview：124B 總參數、每 token 啟動 5.5B 的 MoE 視覺語言模型，底座為 Ling-3.2-Air，採 KDA 加 Gated MLA 混合注意力，原生上下文 262,144 tokens，MIT 授權、權重公開下載。**最大機制創新是 Self-Spec 自推測解碼：同一組權重先以塊擴散並行起草多個 token，再用一次自迴歸前向驗證整塊，不需外掛草稿模型，也不用維護第二套權重。
+  * **解決痛點 / 推薦場景**：**解決了「推測解碼要多養一個草稿模型、品質與速度常要二選一」的痛點。**舊方法：外掛小模型起草、大模型驗證，兩套權重與對齊成本高；或純自迴歸逐字生成，長輸出慢。甜點區：需要長上下文視覺理解又在意延遲的 Agent 與文件理解場景，可先在自有 GPU 上評估其解碼加速是否在自家工作負載成立。
+  * **量化基準（官方公布，尚未獨立複現）**：端到端加速對照同一模型普通解碼，一般任務 3.27 倍、視覺語言 2.58 倍、Agent 任務每步 2.44 倍；AIME 2026 為 93.33、GPQA Diamond 86.11、Terminal-Bench 2.1 為 73.03、SWE-bench Pro 51.98、OmniDocBench 1.5 為 90.82。速度與品質分開測、設定各模型不一，且 LiveCodeBench v6 的 79.52 低於底座 Ling-3.2-Air 的 83.92，不是全面領先。
+  * **資源**：[發布整理](https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30)、[模型卡整理](https://poixeai.github.io/blog/posts/en/llada-3-0-air-preview/)
+  * **查證狀態**：基準與加速倍率皆為官方公布、尚未獨立複現。名稱帶 Preview，權重可能再變；官方快速啟動需 4 張支援 BF16 與 FlashAttention-3 的 GPU 與專用 SGLang 分支，無託管 API、無量化版，導入成本須先算硬體與分支維護。與同系列 LLaDA3.0-Live 全雙工語音模型為不同模型。
+
+<a id="upd-xing41-flash"></a>
+* **[Xing4.1-Flash (中國電信 285B-A17B MoE，昇騰 910C 訓練、1M 上下文，Apache 2.0 開放權重)](https://poixeai.github.io/blog/posts/en/xing4-1-flash-open-weights/)** `[2026-12-30]` `[MoE]` `[Agent 寫程式]` `[長上下文]` `[開放權重]`
+  * **核心優勢**：**中國電信 XingChen-AGI 於台北時間 12 月 30 日 15:27 在 Hugging Face 靜默上架 Xing4.1-Flash：285B 總參數、每 token 啟動 17B 的稀疏 MoE，原生 1M token 上下文，Apache 2.0 權重公開下載，定位 Agent 寫程式與長程任務。**官方稱全程在 8,192 張華為昇騰 910C 上以 MindSpore 訓練，架構針對昇騰矩陣運算強、向量運算弱的特性做軟硬共設計，是非 NVIDIA 晶片訓出前沿級 Agent 模型並開放權重的代表案例。
+  * **解決痛點 / 推薦場景**：**解決了「長程 Agent 任務需要超長上下文、但前沿模型多綁單一晶片生態」的痛點。**舊方法：上下文不夠要反覆摘要丟資訊，或模型只能在特定加速器上訓練與部署。甜點區：評估地端長上下文 Agent、國產晶片訓練可行性與供應鏈多元化的團隊；權重約 572 GB BF16，部署需多卡，SGLang 需 PR 分支、vLLM 需外掛 plugin。
+  * **量化基準（官方與第三方榜單並列，尚未獨立複現）**：Artificial Analysis 榜單列 Terminal-Bench 4.1 為 50，高於 GLM-5.3 的 40.9 與 DeepSeek-V4.1-Flash-1017 的 32.3；官方內部評測 SWE-Bench ProMax 65.6、CyberGym 89.8、MMLU-Pro 86.8，後者落後對照組，顯示其專長在 Agent 寫程式、非通才全面領先。
+  * **資源**：[模型整理](https://poixeai.github.io/blog/posts/en/xing4-1-flash-open-weights/)、[發布整理](https://www.voltable.com/blog/posts/2026-12-30-xing4-1-flash-285b-open-weights/)
+  * **查證狀態**：訓練晶片規模與多數基準為官方公布，僅 Terminal-Bench 4.1 有第三方榜單佐證，皆尚未獨立複現。無發布會、靜默上架，文件與部署支援成熟度待觀察；Apache 2.0 授權利於商用評估，但 572 GB 權重與分支依賴的維運成本須先算。
 
 <a id="upd-ling-33-flash"></a>
 * **[Ling-3.3-flash 開放權重 (螞蟻集團 inclusionAI 560B 總參數、25B 啟用的原生多模態 MoE，1M 上下文，MIT 授權)](https://huggingface.co/inclusionAI/Ling-3.3-flash)** `[2026-12-25]` `[開放權重]` `[多模態]` `[MoE]` `[MIT]`
