@@ -16,6 +16,10 @@ keywords: ["AI技術更新", "大語言模型", "電腦視覺", "語音處理", 
 
 ---
 
+* **[Agnes 3.1 Pro 與 Flash (Agnes AI 多模態 MoE 雙款，文字圖片影片輸入，原生工具呼叫，權重開放)](https://deep-learning-101.github.io/Large-Language-Model#upd-agnes-31-pro-flash)** `[2026-12-31]` `[多模態 MoE]` `[AI Agent]` `[工具呼叫]` `[開放權重]` `[長上下文]`
+* **[LLaDA3.0-Air-Preview (螞蟻 inclusionAI 124B-A5.5B 視覺語言模型，同一組權重自推測解碼，MIT 開放權重)](https://deep-learning-101.github.io/Large-Language-Model#upd-llada30-air-preview)** `[2026-12-30]` `[視覺語言模型]` `[推測解碼]` `[塊擴散]` `[開放權重]`
+* **[Xing4.1-Flash (中國電信 285B-A17B MoE，昇騰 910C 訓練、1M 上下文，Apache 2.0 開放權重)](https://deep-learning-101.github.io/Large-Language-Model#upd-xing41-flash)** `[2026-12-30]` `[MoE]` `[Agent 寫程式]` `[長上下文]` `[開放權重]`
+* **[Xiaomi-Robotics-2 (小米通用機器人基座模型，200+ 未見場景任務免微調，工廠連折 20 小時料箱，權重未釋出)](https://deep-learning-101.github.io/Computer-Vision#upd-xiaomi-robotics-2)** `[2026-12-30]` `[具身智慧]` `[機器人基座模型]` `[VLA]` `[工廠自動化]`
 * **[Look Ahead Together, Act Locally (台大與 NVIDIA 共享預測 Brain 多機器人協作，ICLR 2027)](https://deep-learning-101.github.io/Computer-Vision#upd-look-ahead-together)** `[2026-12-29]` `[多機器人]` `[具身智慧]` `[共享預測]` `[ICLR 2027]`
 * **[LLaDA3.0-Live (螞蟻 inclusionAI 7.9B 中英全雙工語音模型，邊聊邊把任務交給背景 Agent)](https://deep-learning-101.github.io/Speech-Processing#upd-llada30-live)** `[2026-12-28]` `[全雙工]` `[語音對語音]` `[開放權重]` `[任務委派]`
 * **[MAGI-2 開放權重 (Sand AI 482B 音視訊生成模型，畫面與聲音同一趟生成，非商用授權)](https://deep-learning-101.github.io/Computer-Vision#upd-magi-2-weights)** `[2026-12-28]` `[開放權重]` `[影片生成]` `[音視訊]` `[MoE]`
